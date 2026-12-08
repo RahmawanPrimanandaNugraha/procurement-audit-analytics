@@ -1,0 +1,61 @@
+vendor_id,nama_vendor,npwp,alamat,no_rekening,tanggal_terdaftar,status
+VND-0001,PT Bumi Utama,360260647468723,"Jl. Kartini No. 1, Kota Sampel",4309805009,2023-12-16,Aktif
+VND-0002,PT Tirta Abadi,208121913619399,"Jl. Ahmad Yani No. 2, Kota Fiktif",0916998543,2020-12-23,Aktif
+VND-0003,PT Prima Sentosa,624751079911838,"Jl. Gatot Subroto No. 3, Kota Sampel",4251354278,2023-12-07,Aktif
+VND-0004,CV Surya Persada,084124118244935,"Jl. Merdeka No. 4, Kabupaten Contoh",3487401640,2019-06-20,Aktif
+VND-0005,CV Mitra Sentosa,427868011280598,"Jl. Sudirman No. 5, Kabupaten Contoh",2620450533,2024-04-12,Aktif
+VND-0006,PT Cipta Jaya,692322602563421,"Jl. Merdeka No. 6, Kota Sampel",6073375433,2020-03-02,Aktif
+VND-0007,CV Adhi Jaya,654145868501429,"Jl. Sudirman No. 7, Kabupaten Contoh",4019655698,2024-06-19,Aktif
+VND-0008,CV Adhi Lestari,340608835615951,"Jl. Veteran No. 8, Kota Sampel",4846564823,2022-04-02,Aktif
+VND-0009,PT Mitra Abadi,299468044369957,"Jl. Ahmad Yani No. 9, Kota Fiktif",7738721489,2020-08-20,Aktif
+VND-0010,CV Adhi Makmur,433200379176936,"Jl. Kartini No. 10, Kota Fiktif",7632016328,2024-04-02,Aktif
+VND-0011,PT Nusa Sentosa,317278895798687,"Jl. Kartini No. 11, Kota Fiktif",2774348734,2021-03-16,Aktif
+VND-0012,CV Cipta Sentosa,345581223623166,"Jl. Veteran No. 12, Kabupaten Contoh",5876036690,2018-01-25,Aktif
+VND-0013,PT Bumi Jaya,546688937346706,"Jl. Merdeka No. 13, Kota Fiktif",5627298069,2022-10-22,Aktif
+VND-0014,PT Karya Abadi,272046537556464,"Jl. Diponegoro No. 14, Kota Fiktif",1708053100,2018-03-25,Aktif
+VND-0015,CV Mitra Persada,923271937452991,"Jl. Sudirman No. 15, Kota Sampel",2419049663,2020-09-21,Aktif
+VND-0016,PT Nusa Jaya,149190586518506,"Jl. Kartini No. 16, Kabupaten Contoh",7165726284,2022-11-20,Aktif
+VND-0017,PT Graha Persada,945314737996507,"Jl. Merdeka No. 17, Kota Sampel",1712748467,2020-02-22,Aktif
+VND-0018,CV Graha Mandiri,136783777014363,"Jl. Ahmad Yani No. 18, Kota Sampel",4957885685,2023-02-02,Aktif
+VND-0019,PT Karya Jaya,444313518233749,"Jl. Merdeka No. 19, Kota Sampel",8941343524,2023-12-28,Aktif
+VND-0020,CV Graha Sejahtera,240084271094777,"Jl. Merdeka No. 20, Kota Fiktif",5204711671,2019-09-04,Aktif
+VND-0021,CV Graha Sentosa,941318699938677,"Jl. Diponegoro No. 21, Kabupaten Contoh",4964990913,2018-11-29,Aktif
+VND-0022,CV Daya Persada,232812067974034,"Jl. Diponegoro No. 22, Kota Sampel",4713493618,2019-09-03,Aktif
+VND-0023,CV Nusa Abadi,421024994717464,"Jl. Gatot Subroto No. 23, Kota Fiktif",8877190659,2019-01-10,Aktif
+VND-0024,CV Sinar Utama,399049027874296,"Jl. Veteran No. 24, Kota Sampel",7175655125,2023-07-23,Aktif
+VND-0025,CV Adhi Sentosa,468071545168087,"Jl. Gatot Subroto No. 25, Kota Sampel",6038597703,2019-06-21,Aktif
+VND-0026,CV Tirta Jaya,477109324808613,"Jl. Kartini No. 26, Kota Fiktif",1712748467,2023-02-14,Aktif
+VND-0027,CV Prima Persada,826398214658404,"Jl. Veteran No. 27, Kabupaten Contoh",4997278755,2021-08-11,Aktif
+VND-0028,PT Cipta Makmur,339636057662702,"Jl. Veteran No. 28, Kota Sampel",8951718702,2019-09-25,Aktif
+VND-0029,CV Graha Perkasa,174596158657809,"Jl. Gatot Subroto No. 29, Kota Fiktif",1343161172,2018-07-08,Aktif
+VND-0030,CV Prima Lestari,504556238692221,"Jl. Kartini No. 30, Kabupaten Contoh",9693792374,2018-02-08,Aktif
+VND-0031,CV Sinar Perkasa,748217594647436,"Jl. Veteran No. 31, Kabupaten Contoh",7136959440,2018-02-03,Aktif
+VND-0032,CV Adhi Sejahtera,909743953394210,"Jl. Pahlawan No. 32, Kota Fiktif",4709521456,2019-06-26,Aktif
+VND-0033,CV Adhi Mandiri,858842474517123,"Jl. Ahmad Yani No. 40, Kota Sampel",6851604817,2020-12-09,Aktif
+VND-0034,CV Bumi Mandiri,965137098593174,"Jl. Pahlawan No. 34, Kabupaten Contoh",6120047113,2023-02-02,Aktif
+VND-0035,PT Karya Perkasa,586926179640537,"Jl. Diponegoro No. 35, Kota Fiktif",7351585064,2023-02-06,Aktif
+VND-0036,CV Tirta Utama,139005329318393,"Jl. Pahlawan No. 36, Kota Fiktif",3529042284,2018-04-16,Aktif
+VND-0037,CV Surya Abadi,205395024026811,"Jl. Merdeka No. 37, Kota Sampel",7758917839,2023-11-06,Aktif
+VND-0038,PT Adhi Abadi,470076617711592,"Jl. Gatot Subroto No. 38, Kabupaten Contoh",1249985698,2023-09-02,Aktif
+VND-0039,CV Sinar Sejahtera,961183673657661,"Jl. Sudirman No. 39, Kabupaten Contoh",5654527111,2019-01-31,Aktif
+VND-0040,PT Nusa Sejahtera,528098851656049,"Jl. Ahmad Yani No. 40, Kota Sampel",4519832731,2022-02-14,Aktif
+VND-0041,PT Prima Sejahtera,149368998094024,"Jl. Merdeka No. 41, Kota Fiktif",4550229612,2023-12-13,Aktif
+VND-0042,PT Karya Lestari,366752545991022,"Jl. Gatot Subroto No. 42, Kota Fiktif",9014767976,2023-09-30,Aktif
+VND-0043,PT Mitra Sejahtera,504556238692221,"Jl. Veteran No. 43, Kota Fiktif",3432445107,2019-06-14,Aktif
+VND-0044,PT Sinar Lestari,683885160607159,"Jl. Kartini No. 44, Kota Sampel",6966416052,2022-01-22,Aktif
+VND-0045,PT Bumi Persada,161369681645352,"Jl. Sudirman No. 45, Kota Fiktif",1818835523,2020-11-14,Aktif
+VND-0046,CV Surya Sentosa,329212779979955,"Jl. Sudirman No. 46, Kabupaten Contoh",2717744905,2023-03-07,Aktif
+VND-0047,CV Daya Sejahtera,700541199867980,"Jl. Sudirman No. 47, Kabupaten Contoh",7935978207,2018-12-12,Aktif
+VND-0048,PT Bumi Sentosa,820377889255466,"Jl. Gatot Subroto No. 48, Kota Sampel",5905151864,2019-09-08,Aktif
+VND-0049,CV Cipta Lestari,519254629148652,"Jl. Ahmad Yani No. 49, Kabupaten Contoh",8168505423,2020-02-26,Aktif
+VND-0050,CV Daya Sentosa,322141888059296,"Jl. Kartini No. 50, Kota Sampel",2229270653,2021-03-13,Aktif
+VND-0051,CV Tirta Perkasa,738347359774688,"Jl. Sudirman No. 51, Kota Sampel",6239240758,2023-10-15,Aktif
+VND-0052,CV Cipta Utama,141247826137506,"Jl. Ahmad Yani No. 52, Kota Fiktif",0685361530,2021-10-05,Aktif
+VND-0053,PT Mitra Perkasa,220472779010432,"Jl. Diponegoro No. 53, Kabupaten Contoh",8986143410,2023-02-16,Aktif
+VND-0054,PT Surya Utama,117980893246095,"Jl. Merdeka No. 54, Kabupaten Contoh",3962185188,2023-04-10,Aktif
+VND-0055,PT Bumi Sejahtera,065405153195205,"Jl. Gatot Subroto No. 55, Kota Fiktif",8527722170,2018-06-29,Aktif
+VND-0056,PT Mitra Makmur,305486874034505,"Jl. Kartini No. 56, Kabupaten Contoh",4156676527,2023-10-28,Aktif
+VND-0057,PT Surya Jaya,416169284511544,"Jl. Veteran No. 57, Kabupaten Contoh",7962757059,2018-08-23,Aktif
+VND-0058,CV Cipta Sejahtera,165820297021355,"Jl. Pahlawan No. 58, Kota Sampel",6909275571,2022-02-12,Aktif
+VND-0059,PT Karya Utama,654310278681447,"Jl. Kartini No. 59, Kota Fiktif",3947312172,2021-08-02,Aktif
+VND-0060,PT Adhi Persada,518844225831323,"Jl. Sudirman No. 60, Kota Fiktif",7058957829,2021-06-20,Aktif

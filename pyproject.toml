@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "procurement-audit-analytics"
+version = "1.7.0"
+description = "Analitik audit pengadaan barang/jasa: Benford, duplikasi pembayaran, pemecahan paket, dan konsentrasi vendor"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rahmawan Primananda Nugraha" }]
+dependencies = []
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.35,<2", "pandas>=2.0,<4", "plotly>=5.20,<7", "reportlab>=4.2,<5"]
+
+[project.scripts]
+procurement-audit = "procurement_audit.__main__:main"
+
+[tool.setuptools]
+packages = ["procurement_audit"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+procurement_audit = ["audit_config.json"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+# Teks laporan (kriteria, rekomendasi) sengaja ditulis sebagai kalimat utuh.
+ignore = ["E501"]

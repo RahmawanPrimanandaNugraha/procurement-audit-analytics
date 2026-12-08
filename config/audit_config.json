@@ -1,0 +1,43 @@
+{
+  "entity_name": "Dinas Contoh Kabupaten Fiktif (data sintetis)",
+  "pl_method_name": "Pengadaan Langsung",
+  "pl_limits": {
+    "Barang/Jasa Lainnya": 200000000,
+    "Konstruksi": 400000000,
+    "Konsultansi": 100000000
+  },
+  "near_threshold_ratio": 0.9,
+  "split_window_days": 30,
+  "duplicate_window_days": 14,
+  "split_description_similarity": 0.6,
+  "benford": {
+    "min_records": 100,
+    "mad_nonconformity": 0.015
+  },
+  "concentration": {
+    "min_contracts": 10,
+    "min_share": 0.3
+  },
+  "risk_methodology": {
+    "scale": "Likelihood x Impact",
+    "matrix": {
+      "1": "Rendah",
+      "2": "Rendah",
+      "3": "Sedang",
+      "4": "Sedang",
+      "6": "Tinggi",
+      "9": "Tinggi"
+    },
+    "note": "Skor 1–3 × 1–3 hanya menghasilkan nilai 1, 2, 3, 4, 6, dan 9. Skor bersifat metodologi simulasi portfolio. Dalam pemeriksaan nyata, skala dan parameter risiko ditetapkan sesuai tujuan pemeriksaan dan ketentuan yang berlaku."
+  },
+  "risk_profiles": {
+    "P-01": {"likelihood": 2, "impact": 2, "rationale": "Penyimpangan distribusi digit hanya indikator statistik; perlu ditelusuri ke dokumen sumber sebelum disimpulkan."},
+    "P-02": {"likelihood": 2, "impact": 3, "rationale": "Invoice yang sama dibayar lebih dari sekali dapat menyebabkan pembayaran ganda dan kerugian keuangan."},
+    "P-03": {"likelihood": 2, "impact": 2, "rationale": "Nilai yang sama pada vendor yang sama dengan nomor invoice berbeda dapat mengindikasikan pembayaran ganda yang disamarkan."},
+    "P-04": {"likelihood": 2, "impact": 3, "rationale": "Pemecahan paket dapat menghindari tender dan membatasi persaingan usaha yang sehat."},
+    "P-05": {"likelihood": 2, "impact": 2, "rationale": "Nilai yang menggerombol tepat di bawah ambang dapat mengindikasikan pengaturan nilai untuk menghindari metode pengadaan yang lebih ketat."},
+    "P-06": {"likelihood": 3, "impact": 2, "rationale": "Pengadaan langsung di atas batas nilai merupakan pelanggaran langsung terhadap ketentuan metode pengadaan."},
+    "P-07": {"likelihood": 2, "impact": 3, "rationale": "Vendor yang berbagi identitas dapat mengindikasikan perusahaan boneka atau persekongkolan dalam pengadaan."},
+    "P-08": {"likelihood": 2, "impact": 2, "rationale": "Konsentrasi pengadaan langsung pada satu vendor dapat mengindikasikan penunjukan yang tidak kompetitif."}
+  }
+}

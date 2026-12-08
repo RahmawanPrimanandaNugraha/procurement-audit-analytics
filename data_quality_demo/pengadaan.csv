@@ -1,0 +1,721 @@
+paket_id,tanggal_kontrak,unit_kerja,vendor_id,deskripsi,jenis,metode,nilai,nomor_invoice,tanggal_bayar,status_pembayaran,nilai_dibayar
+PKT-0001,2026-01-04,Umum dan Kepegawaian,VND-0026,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,65420000,INV/0026/00195,2026-01-20,lunas,65420000
+PKT-0002,2026-01-04,Umum dan Kepegawaian,VND-0025,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,76113000,INV/0025/00156,2026-02-06,lunas,76113000
+PKT-0003,2026-01-05,Teknologi Informasi,VND-0017,Jasa konsultansi perencanaan,Konsultansi,Tender,244062000,INV/0017/00523,2026-02-17,lunas,244062000
+PKT-0004,2026-01-06,Perencanaan,VND-0026,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,12957000,INV/0026/00337,2026-01-25,lunas,12957000
+PKT-0005,2026-01-06,Sarana dan Prasarana,VND-0003,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,4097000,INV/0003/00658,2026-02-19,lunas,4097000
+PKT-0006,2026-01-07,Sekretariat,VND-0016,Jasa pengawasan pekerjaan,Konsultansi,Tender,183021000,INV/0016/00042,2026-02-07,lunas,183021000
+PKT-0007,2026-01-07,Sekretariat,VND-0022,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,205353000,INV/0022/00118,2026-02-14,lunas,205353000
+PKT-0008,2026-01-08,Perencanaan,VND-0023,Jasa pengawasan pekerjaan,Konsultansi,Tender,434010000,INV/0023/00320,2026-02-06,lunas,434010000
+PKT-0009,2026-01-08,Sekretariat,VND-0039,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,38681000,INV/0039/00036,2026-02-12,lunas,38681000
+PKT-0010,2026-01-08,Sekretariat,VND-0006,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,77179000,INV/0006/00097,2026-02-18,lunas,77179000
+PKT-0011,2026-01-10,Perencanaan,VND-0059,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,1372000,INV/0059/00264,2026-02-24,lunas,1372000
+PKT-0012,2026-01-10,Umum dan Kepegawaian,VND-0031,Jasa pengawasan pekerjaan,Konsultansi,Tender,163277000,INV/0031/00147,2026-02-17,lunas,163277000
+PKT-0013,2026-01-11,Perencanaan,VND-0034,Rehabilitasi ruang kerja,Konstruksi,E-Purchasing,21752000,INV/0034/00248,2026-01-26,lunas,21752000
+PKT-0014,2026-01-11,Sekretariat,VND-0051,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,5464000,INV/0051/00039,2026-02-06,lunas,5464000
+PKT-0015,2026-01-11,Teknologi Informasi,VND-0020,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,53894000,INV/0020/00725,2026-02-07,lunas,53894000
+PKT-0016,2026-01-11,Umum dan Kepegawaian,VND-0003,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,91024000,INV/0003/00134,2026-02-19,lunas,91024000
+PKT-0017,2026-01-12,Sekretariat,VND-0060,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,325462000,INV/0060/00083,2026-02-21,lunas,325462000
+PKT-0018,2026-01-12,Sekretariat,VND-0044,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,917276000,INV/0044/00014,2026-02-21,lunas,917276000
+PKT-0019,2026-01-13,Perencanaan,VND-0041,Rehabilitasi ruang kerja,Konstruksi,E-Purchasing,365174000,INV/0041/00350,2026-02-21,lunas,365174000
+PKT-0020,2026-01-13,Teknologi Informasi,VND-0020,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,59295000,INV/0020/00726,2026-02-18,lunas,59295000
+PKT-0021,2026-01-13,Teknologi Informasi,VND-0044,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,649382000,INV/0044/00547,2026-02-18,lunas,649382000
+PKT-0022,2026-01-14,Umum dan Kepegawaian,VND-0051,Jasa pengawasan pekerjaan,Konsultansi,Tender,175135000,INV/0051/00228,2026-02-16,lunas,175135000
+PKT-0023,2026-01-16,Perencanaan,VND-0043,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,19387000,INV/0043/00304,2026-02-11,lunas,19387000
+PKT-0024,2026-01-16,Sarana dan Prasarana,VND-0032,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,6494000,INV/0032/00688,2026-02-28,lunas,6494000
+PKT-0025,2026-01-17,Umum dan Kepegawaian,VND-0041,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,3814000,INV/0041/00209,2026-02-05,lunas,3814000
+PKT-0026,2026-01-17,Umum dan Kepegawaian,VND-0020,Rehabilitasi ruang kerja,Konstruksi,E-Purchasing,98610000,INV/0020/00129,2026-02-12,lunas,98610000
+PKT-0027,2026-01-18,Teknologi Informasi,VND-0044,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,1372000,INV/0044/00564,2026-02-07,lunas,1372000
+PKT-0028,2026-01-18,Umum dan Kepegawaian,VND-0023,Kajian kebutuhan sistem informasi,Konsultansi,E-Purchasing,946162000,INV/0023/00185,2026-02-10,lunas,946162000
+PKT-0029,2026-01-19,Perencanaan,VND-0015,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,4870000,INV/0015/00334,2026-02-27,lunas,4870000
+PKT-0030,2026-01-19,Teknologi Informasi,VND-0020,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,54071000,INV/0020/00727,2026-02-19,lunas,54071000
+PKT-0031,2026-01-19,Umum dan Kepegawaian,VND-0028,Pemeliharaan jalan lingkungan kantor,Konstruksi,Tender,904430000,INV/0028/00143,2026-02-06,lunas,904430000
+PKT-0032,2026-01-20,Keuangan,VND-0026,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,32546000,INV/0026/00397,2026-02-14,lunas,32546000
+PKT-0033,2026-01-20,Keuangan,VND-0054,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,91728000,INV/0054/00438,2026-02-06,lunas,91728000
+PKT-0034,2026-01-20,Sekretariat,VND-0025,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,3868000,INV/0025/00096,2026-03-05,lunas,3868000
+PKT-0035,2026-01-21,Umum dan Kepegawaian,VND-0021,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,7760000,INV/0021/00203,2026-02-10,lunas,7760000
+PKT-0036,2026-01-21,Umum dan Kepegawaian,VND-0058,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,369343000,INV/0058/00217,2026-02-13,lunas,369343000
+PKT-0037,2026-01-22,Teknologi Informasi,VND-0046,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,97163000,INV/0046/00556,2026-02-12,lunas,97163000
+PKT-0038,2026-01-22,Teknologi Informasi,VND-0003,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,153993000,INV/0003/00528,2026-02-24,lunas,153993000
+PKT-0039,2026-01-23,Keuangan,VND-0060,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,193865000,INV/0060/00375,2026-02-24,lunas,193865000
+PKT-0040,2026-01-23,Perencanaan,VND-0041,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,17278000,INV/0041/00255,2026-02-09,lunas,17278000
+PKT-0041,2026-01-23,Perencanaan,VND-0004,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,18302000,INV/0004/00328,2026-02-22,lunas,18302000
+PKT-0042,2026-01-23,Teknologi Informasi,VND-0059,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,27384000,INV/0059/00553,2026-03-06,lunas,27384000
+PKT-0043,2026-01-23,Teknologi Informasi,VND-0024,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,172783000,INV/0024/00595,2026-03-08,lunas,172783000
+PKT-0044,2026-01-23,Umum dan Kepegawaian,VND-0015,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,98455000,INV/0015/00187,2026-02-20,lunas,98455000
+PKT-0045,2026-01-24,Perencanaan,VND-0032,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,1090000,INV/0032/00356,2026-02-11,lunas,1090000
+PKT-0046,2026-01-24,Perencanaan,VND-0044,Pemeliharaan jalan lingkungan kantor,Konstruksi,E-Purchasing,38681000,INV/0044/00267,2026-03-06,lunas,38681000
+PKT-0047,2026-01-24,Sarana dan Prasarana,VND-0006,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,96477000,INV/0006/00735,2026-02-25,lunas,96477000
+PKT-0048,2026-01-25,Sarana dan Prasarana,VND-0037,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,728618000,INV/0037/00685,2026-03-08,lunas,728618000
+PKT-0049,2026-01-25,Teknologi Informasi,VND-0035,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,3447000,INV/0035/00511,2026-02-10,lunas,3447000
+PKT-0050,2026-01-25,Teknologi Informasi,VND-0025,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,43401000,INV/0025/00509,2026-03-05,lunas,43401000
+PKT-0051,2026-01-26,Sarana dan Prasarana,VND-0024,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,409732000,INV/0024/00643,2026-02-22,lunas,409732000
+PKT-0052,2026-01-26,Sekretariat,VND-0015,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,1223000,INV/0015/00065,2026-02-22,lunas,1223000
+PKT-0053,2026-01-26,Teknologi Informasi,VND-0039,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,5158000,INV/0039/00557,2026-03-02,lunas,5158000
+PKT-0054,2026-01-27,Perencanaan,VND-0053,Pembangunan pagar kantor,Konstruksi,E-Purchasing,325462000,INV/0053/00290,2026-03-08,lunas,325462000
+PKT-0055,2026-01-27,Teknologi Informasi,VND-0050,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,40973000,INV/0050/00558,2026-02-11,lunas,40973000
+PKT-0056,2026-01-28,Perencanaan,VND-0042,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,1728000,INV/0042/00256,2026-02-14,lunas,1728000
+PKT-0057,2026-01-28,Sekretariat,VND-0027,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,9173000,INV/0027/00088,2026-02-25,lunas,9173000
+PKT-0058,2026-01-28,Sekretariat,VND-0043,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,163117000,INV/0043/00069,2026-03-03,lunas,163117000
+PKT-0059,2026-01-29,Umum dan Kepegawaian,VND-0037,Jasa pengawasan pekerjaan,Konsultansi,Tender,493069000,INV/0037/00172,2026-03-09,lunas,493069000
+PKT-0060,2026-01-29,Umum dan Kepegawaian,VND-0037,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,802692000,INV/0037/00239,2026-02-26,lunas,802692000
+PKT-0061,2026-01-30,Sekretariat,VND-0022,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,258523000,INV/0022/00030,2026-02-19,lunas,258523000
+PKT-0062,2026-01-31,Perencanaan,VND-0022,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,13725000,INV/0022/00287,2026-03-16,lunas,13725000
+PKT-0063,2026-01-31,Teknologi Informasi,VND-0040,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,7286000,INV/0040/00481,2026-03-04,lunas,7286000
+PKT-0064,2026-02-01,Sekretariat,VND-0019,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,1372000,INV/0019/00066,2026-03-07,lunas,1372000
+PKT-0065,2026-02-03,Keuangan,VND-0017,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,2175000,INV/0017/00408,2026-02-23,lunas,2175000
+PKT-0066,2026-02-03,Perencanaan,VND-0055,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,409732000,INV/0055/00272,2026-02-23,lunas,409732000
+PKT-0067,2026-02-03,Sekretariat,VND-0060,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,2175000,INV/0060/00056,2026-02-19,lunas,2175000
+PKT-0068,2026-02-03,Sekretariat,VND-0037,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,11548000,INV/0037/00033,2026-02-19,lunas,11548000
+PKT-0069,2026-02-04,Teknologi Informasi,VND-0053,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,290068000,INV/0053/00580,2026-02-18,lunas,290068000
+PKT-0070,2026-02-05,Sarana dan Prasarana,VND-0029,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,5788000,INV/0029/00672,2026-02-26,lunas,5788000
+PKT-0071,2026-02-05,Sarana dan Prasarana,VND-0052,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,77179000,INV/0052/00678,2026-03-12,lunas,77179000
+PKT-0072,2026-02-06,Perencanaan,VND-0022,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,13725000,INV/0022/00743,2026-03-24,lunas,13725000
+PKT-0073,2026-02-06,Sarana dan Prasarana,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,19013000,INV/0032/00762,2026-03-13,lunas,19013000
+PKT-0074,2026-02-06,Sarana dan Prasarana,VND-0048,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,158991000,INV/0048/00740,2026-03-04,lunas,158991000
+PKT-0075,2026-02-06,Teknologi Informasi,VND-0023,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,1090000,INV/0023/00571,2026-03-21,lunas,1090000
+PKT-0076,2026-02-07,Keuangan,VND-0009,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,2738000,INV/0009/00460,2026-02-23,lunas,2738000
+PKT-0077,2026-02-07,Sekretariat,VND-0003,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,97163000,INV/0003/00064,2026-02-24,lunas,97163000
+PKT-0078,2026-02-07,Umum dan Kepegawaian,VND-0036,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,7565000,INV/0036/00221,2026-03-13,lunas,7565000
+PKT-0079,2026-02-08,Keuangan,VND-0008,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,1155000,INV/0008/00433,2026-03-22,lunas,1155000
+PKT-0080,2026-02-08,Keuangan,VND-0047,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,7286000,INV/0047/00381,2026-03-16,lunas,7286000
+PKT-0081,2026-02-08,Sarana dan Prasarana,VND-0060,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,386812000,INV/0060/00611,2026-03-19,lunas,386812000
+PKT-0082,2026-02-09,Keuangan,VND-0014,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,36517000,INV/0014/00466,2026-03-01,lunas,36517000
+PKT-0083,2026-02-09,Perencanaan,VND-0010,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,72862000,INV/0010/00327,2026-03-24,lunas,72862000
+PKT-0084,2026-02-10,Perencanaan,VND-0033,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,9173000,INV/0033/00332,2026-03-14,lunas,9173000
+PKT-0085,2026-02-10,Perencanaan,VND-0005,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,649382000,INV/0005/00341,2026-03-02,lunas,649382000
+PKT-0086,2026-02-10,Sekretariat,VND-0010,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,10292000,INV/0010/00108,2026-03-05,lunas,10292000
+PKT-0087,2026-02-11,Umum dan Kepegawaian,VND-0005,Jasa konsultansi perencanaan,Konsultansi,Tender,218696000,INV/0005/00170,2026-03-25,lunas,218696000
+PKT-0088,2026-02-12,Sarana dan Prasarana,VND-0009,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,8660000,INV/0009/00719,2026-03-28,lunas,8660000
+PKT-0089,2026-02-12,Sarana dan Prasarana,VND-0032,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,13438000,INV/0032/00774,2026-03-17,lunas,13438000
+PKT-0090,2026-02-12,Teknologi Informasi,VND-0035,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,434010000,INV/0035/00598,2026-03-17,lunas,434010000
+PKT-0091,2026-02-13,Keuangan,VND-0041,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,34475000,INV/0041/00464,2026-03-22,lunas,34475000
+PKT-0092,2026-02-13,Teknologi Informasi,VND-0047,Kajian kebutuhan sistem informasi,Konsultansi,Tender,163117000,INV/0047/00596,2026-03-16,lunas,163117000
+PKT-0093,2026-02-13,Teknologi Informasi,VND-0040,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,771792000,INV/0040/00597,2026-03-14,lunas,771792000
+PKT-0094,2026-02-14,Sarana dan Prasarana,VND-0012,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,7286000,INV/0012/00636,2026-03-18,lunas,7286000
+PKT-0095,2026-02-15,Umum dan Kepegawaian,VND-0035,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,3483000,INV/0035/00136,2026-03-10,lunas,3483000
+PKT-0096,2026-02-16,Keuangan,VND-0057,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,1939000,INV/0057/00420,2026-03-21,lunas,1939000
+PKT-0097,2026-02-16,Umum dan Kepegawaian,VND-0033,Jasa konsultansi perencanaan,Konsultansi,E-Purchasing,92248000,INV/0033/00159,2026-03-27,lunas,92248000
+PKT-0098,2026-02-17,Teknologi Informasi,VND-0027,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,1631000,INV/0027/00529,2026-03-13,lunas,1631000
+PKT-0099,2026-02-17,Teknologi Informasi,VND-0016,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,1939000,INV/0016/00551,2026-03-31,lunas,1939000
+PKT-0100,2026-02-17,Teknologi Informasi,VND-0012,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,48697000,INV/0012/00565,2026-03-31,lunas,48697000
+PKT-0101,2026-02-17,Umum dan Kepegawaian,VND-0008,Kajian kebutuhan sistem informasi,Konsultansi,Tender,4262000,INV/0008/00126,2026-03-27,lunas,4262000
+PKT-0102,2026-02-18,Keuangan,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,14538000,INV/0032/00448,2026-03-25,lunas,14538000
+PKT-0103,2026-02-18,Perencanaan,VND-0009,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,67696000,INV/0009/00721,2026-03-17,lunas,67696000
+PKT-0104,2026-02-18,Perencanaan,VND-0028,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,129569000,INV/0028/00246,2026-03-29,lunas,129569000
+PKT-0105,2026-02-18,Umum dan Kepegawaian,VND-0014,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,614168000,INV/0014/00231,2026-04-04,lunas,614168000
+PKT-0106,2026-02-19,Perencanaan,VND-0005,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,817523000,INV/0005/00265,2026-03-21,lunas,817523000
+PKT-0107,2026-02-19,Teknologi Informasi,VND-0045,Kajian kebutuhan sistem informasi,Konsultansi,Tender,230409000,INV/0045/00517,2026-03-15,lunas,230409000
+PKT-0108,2026-02-20,Keuangan,VND-0048,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,64938000,INV/0048/00389,2026-03-10,lunas,64938000
+PKT-0109,2026-02-20,Sekretariat,VND-0054,Rehabilitasi ruang kerja,Konstruksi,E-Purchasing,365174000,INV/0054/00074,2026-03-09,lunas,365174000
+PKT-0110,2026-02-20,Sekretariat,VND-0051,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,434010000,INV/0051/00112,2026-03-30,lunas,434010000
+PKT-0111,2026-02-20,Umum dan Kepegawaian,VND-0022,Rehabilitasi ruang kerja,Konstruksi,E-Purchasing,158859000,INV/0022/00171,2026-03-08,lunas,158859000
+PKT-0112,2026-02-21,Keuangan,VND-0014,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,11548000,INV/0014/00442,2026-03-31,lunas,11548000
+PKT-0113,2026-02-21,Perencanaan,VND-0001,Rehabilitasi ruang kerja,Konstruksi,E-Purchasing,5464000,INV/0001/00268,2026-03-17,lunas,5464000
+PKT-0114,2026-02-21,Perencanaan,VND-0009,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,61831000,INV/0009/00722,2026-03-14,lunas,61831000
+PKT-0115,2026-02-21,Sekretariat,VND-0009,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,86596000,INV/0009/00041,2026-03-27,lunas,86596000
+PKT-0116,2026-02-22,Sekretariat,VND-0016,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,40973000,INV/0016/00093,2026-03-24,lunas,40973000
+PKT-0117,2026-02-22,Umum dan Kepegawaian,VND-0023,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,64887000,INV/0023/00214,2026-04-03,lunas,64887000
+PKT-0118,2026-02-23,Sarana dan Prasarana,VND-0016,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,4597000,INV/0016/00660,2026-03-09,lunas,4597000
+PKT-0119,2026-02-24,Perencanaan,VND-0018,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,40973000,INV/0018/00259,2026-03-18,lunas,40973000
+PKT-0120,2026-02-24,Perencanaan,VND-0009,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,60909000,INV/0009/00724,2026-03-13,lunas,60909000
+PKT-0121,2026-02-24,Perencanaan,VND-0009,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,61279000,INV/0009/00723,2026-04-06,lunas,61279000
+PKT-0122,2026-02-24,Sarana dan Prasarana,VND-0032,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,18002000,INV/0032/00767,2026-04-10,lunas,18002000
+PKT-0123,2026-02-24,Umum dan Kepegawaian,VND-0013,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,29638000,INV/0013/00206,2026-03-26,lunas,29638000
+PKT-0124,2026-02-24,Umum dan Kepegawaian,VND-0016,Jasa pengawasan pekerjaan,Konsultansi,Tender,821480000,INV/0016/00182,2026-03-13,lunas,821480000
+PKT-0125,2026-02-25,Umum dan Kepegawaian,VND-0001,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,7373000,INV/0001/00168,2026-03-25,lunas,7373000
+PKT-0126,2026-02-26,Perencanaan,VND-0044,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,231151000,INV/0044/00738,2026-04-09,lunas,231151000
+PKT-0127,2026-02-26,Perencanaan,VND-0040,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,273842000,INV/0040/00260,2026-03-30,lunas,273842000
+PKT-0128,2026-02-27,Keuangan,VND-0015,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,3868000,INV/0015/00450,2026-04-04,lunas,3868000
+PKT-0129,2026-02-27,Keuangan,VND-0042,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,137246000,INV/0042/00366,2026-03-29,lunas,137246000
+PKT-0130,2026-02-27,Keuangan,VND-0006,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,273842000,INV/0006/00393,2026-03-13,lunas,273842000
+PKT-0131,2026-02-27,Perencanaan,VND-0039,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,77179000,INV/0039/00261,2026-03-29,lunas,77179000
+PKT-0132,2026-02-27,Sarana dan Prasarana,VND-0007,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,20535000,INV/0007/00613,2026-03-17,lunas,20535000
+PKT-0133,2026-02-27,Sarana dan Prasarana,VND-0039,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,51582000,INV/0039/00630,2026-03-27,lunas,51582000
+PKT-0134,2026-02-28,Sekretariat,VND-0057,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,613056000,INV/0057/00005,2026-04-06,lunas,613056000
+PKT-0135,2026-02-28,Umum dan Kepegawaian,VND-0004,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,411509000,INV/0004/00200,2026-04-11,lunas,411509000
+PKT-0136,2026-03-01,Perencanaan,VND-0001,Rehabilitasi ruang kerja,Konstruksi,E-Purchasing,5464000,INV/0001/00268,2026-03-23,lunas,5464000
+PKT-0137,2026-03-01,Sarana dan Prasarana,VND-0030,Kajian kebutuhan sistem informasi,Konsultansi,Tender,771792000,INV/0030/00668,2026-03-17,lunas,771792000
+PKT-0138,2026-03-01,Teknologi Informasi,VND-0031,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,4597000,INV/0031/00482,2026-04-05,lunas,4597000
+PKT-0139,2026-03-02,Perencanaan,VND-0005,Jasa pengawasan pekerjaan,Konsultansi,E-Purchasing,1939000,INV/0005/00275,2026-04-05,lunas,1939000
+PKT-0140,2026-03-02,Sekretariat,VND-0043,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,1155000,INV/0043/00063,2026-03-17,lunas,1155000
+PKT-0141,2026-03-02,Sekretariat,VND-0047,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,1296000,INV/0047/00038,2026-04-01,lunas,1296000
+PKT-0142,2026-03-03,Perencanaan,VND-0035,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,61306000,INV/0035/00322,2026-03-18,lunas,61306000
+PKT-0143,2026-03-04,Umum dan Kepegawaian,VND-0033,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,39187000,INV/0033/00146,2026-03-20,lunas,39187000
+PKT-0144,2026-03-04,Umum dan Kepegawaian,VND-0026,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,365307000,INV/0026/00210,2026-04-18,lunas,365307000
+PKT-0145,2026-03-05,Keuangan,VND-0025,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,10902000,INV/0025/00365,2026-04-08,lunas,10902000
+PKT-0146,2026-03-05,Sarana dan Prasarana,VND-0032,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,19808000,INV/0032/00750,2026-04-08,lunas,19808000
+PKT-0147,2026-03-05,Sekretariat,VND-0049,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,4340000,INV/0049/00078,2026-04-03,lunas,4340000
+PKT-0148,2026-03-06,Keuangan,VND-0030,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,8660000,INV/0030/00398,2026-03-20,lunas,8660000
+PKT-0149,2026-03-06,Sarana dan Prasarana,VND-0039,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,45973000,INV/0039/00606,2026-04-13,lunas,45973000
+PKT-0150,2026-03-08,Teknologi Informasi,VND-0029,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,6879000,INV/0029/00518,2026-04-14,lunas,6879000
+PKT-0151,2026-03-08,Umum dan Kepegawaian,VND-0016,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,631340000,INV/0016/00236,2026-04-22,lunas,631340000
+PKT-0152,2026-03-09,Teknologi Informasi,VND-0005,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,9173000,INV/0005/00589,2026-03-24,lunas,9173000
+PKT-0153,2026-03-10,Perencanaan,VND-0043,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,6131000,INV/0043/00296,2026-04-13,lunas,6131000
+PKT-0154,2026-03-10,Sarana dan Prasarana,VND-0032,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,15846000,INV/0032/00758,2026-03-25,lunas,15846000
+PKT-0155,2026-03-11,Sarana dan Prasarana,VND-0041,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,4870000,INV/0041/00628,2026-04-13,lunas,4870000
+PKT-0156,2026-03-12,Keuangan,VND-0044,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,434010000,INV/0044/00403,2026-04-01,lunas,434010000
+PKT-0157,2026-03-12,Perencanaan,VND-0012,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,68786000,INV/0012/00301,2026-04-15,lunas,68786000
+PKT-0158,2026-03-12,Perencanaan,VND-0002,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,258523000,INV/0002/00254,2026-04-05,lunas,258523000
+PKT-0159,2026-03-12,Teknologi Informasi,VND-0009,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,23041000,INV/0009/00496,2026-04-07,lunas,23041000
+PKT-0160,2026-03-13,Keuangan,VND-0003,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,4870000,INV/0003/00452,2026-04-24,lunas,4870000
+PKT-0161,2026-03-13,Perencanaan,VND-0058,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,102920000,INV/0058/00252,2026-04-18,lunas,102920000
+PKT-0162,2026-03-13,Sarana dan Prasarana,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,12285000,INV/0032/00744,2026-03-30,lunas,12285000
+PKT-0163,2026-03-13,Teknologi Informasi,VND-0056,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,6494000,INV/0056/00533,2026-04-17,lunas,6494000
+PKT-0164,2026-03-14,Keuangan,VND-0012,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,1830000,INV/0012/00423,2026-04-26,lunas,1830000
+PKT-0165,2026-03-14,Keuangan,VND-0031,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,230409000,INV/0031/00427,2026-03-28,lunas,230409000
+PKT-0166,2026-03-15,Sekretariat,VND-0036,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,1454000,INV/0036/00031,2026-04-24,lunas,1454000
+PKT-0167,2026-03-15,Umum dan Kepegawaian,VND-0011,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,6109000,INV/0011/00141,2026-04-20,lunas,6109000
+PKT-0168,2026-03-16,Perencanaan,VND-0013,Pemeliharaan jalan lingkungan kantor,Konstruksi,E-Purchasing,771792000,INV/0013/00349,2026-04-03,lunas,771792000
+PKT-0169,2026-03-16,Sarana dan Prasarana,VND-0008,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,2585000,INV/0008/00692,2026-03-31,lunas,2585000
+PKT-0170,2026-03-17,Umum dan Kepegawaian,VND-0005,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,3819000,INV/0005/00197,2026-04-22,lunas,3819000
+PKT-0171,2026-03-18,Sarana dan Prasarana,VND-0006,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,578539000,INV/0006/00739,2026-04-26,lunas,578539000
+PKT-0172,2026-03-18,Teknologi Informasi,VND-0007,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,145378000,INV/0007/00555,2026-04-09,lunas,145378000
+PKT-0173,2026-03-19,Sekretariat,VND-0019,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,3652000,INV/0019/00026,2026-04-07,lunas,3652000
+PKT-0174,2026-03-19,Teknologi Informasi,VND-0037,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,1029000,INV/0037/00498,2026-04-22,lunas,1029000
+PKT-0175,2026-03-19,Teknologi Informasi,VND-0046,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,32546000,INV/0046/00521,2026-04-28,lunas,32546000
+PKT-0176,2026-03-19,Teknologi Informasi,VND-0049,Pemeliharaan jalan lingkungan kantor,Konstruksi,E-Purchasing,365174000,INV/0049/00500,2026-04-28,lunas,365174000
+PKT-0177,2026-03-20,Sarana dan Prasarana,VND-0014,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,27384000,INV/0014/00676,2026-04-04,lunas,27384000
+PKT-0178,2026-03-21,Keuangan,VND-0001,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,5788000,INV/0001/00405,2026-04-30,lunas,5788000
+PKT-0179,2026-03-21,Perencanaan,VND-0015,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,3652000,INV/0015/00352,2026-04-22,lunas,3652000
+PKT-0180,2026-03-21,Sekretariat,VND-0055,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,486968000,INV/0055/00051,2026-05-02,lunas,486968000
+PKT-0181,2026-03-21,Teknologi Informasi,VND-0002,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,8660000,INV/0002/00548,2026-04-28,lunas,8660000
+PKT-0182,2026-03-21,Umum dan Kepegawaian,VND-0038,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,46730000,INV/0038/00223,2026-04-10,lunas,46730000
+PKT-0183,2026-03-22,Perencanaan,VND-0013,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,486968000,INV/0013/00242,2026-05-01,lunas,486968000
+PKT-0184,2026-03-22,Sekretariat,VND-0033,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,3073000,INV/0033/00089,2026-04-28,lunas,3073000
+PKT-0185,2026-03-23,Perencanaan,VND-0044,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,25852000,INV/0044/00258,2026-04-25,lunas,25852000
+PKT-0186,2026-03-24,Keuangan,VND-0053,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,43401000,INV/0053/00455,2026-04-30,lunas,43401000
+PKT-0187,2026-03-24,Sarana dan Prasarana,VND-0048,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,7718000,INV/0048/00689,2026-04-28,lunas,7718000
+PKT-0188,2026-03-24,Sarana dan Prasarana,VND-0013,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,917276000,INV/0013/00718,2026-04-14,lunas,917276000
+PKT-0189,2026-03-25,Perencanaan,VND-0031,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,122321000,INV/0031/00280,2026-04-18,lunas,122321000
+PKT-0190,2026-03-25,Sarana dan Prasarana,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,14712000,INV/0032/00755,2026-05-03,lunas,14712000
+PKT-0191,2026-03-25,Teknologi Informasi,VND-0001,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,64938000,INV/0001/00561,2026-04-14,lunas,64938000
+PKT-0192,2026-03-27,Perencanaan,VND-0010,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,1540000,INV/0010/00305,2026-04-28,lunas,1540000
+PKT-0193,2026-03-29,Perencanaan,VND-0026,Rehabilitasi ruang kerja,Konstruksi,E-Purchasing,217520000,INV/0026/00253,2026-04-26,lunas,217520000
+PKT-0194,2026-03-29,Teknologi Informasi,VND-0025,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,258523000,INV/0025/00549,2026-04-19,lunas,258523000
+PKT-0195,2026-03-29,Umum dan Kepegawaian,VND-0021,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,717993000,INV/0021/00163,2026-04-19,lunas,717993000
+PKT-0196,2026-03-30,Keuangan,VND-0036,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,19387000,INV/0036/00470,2026-05-04,lunas,19387000
+PKT-0197,2026-03-30,Umum dan Kepegawaian,VND-0025,Pemeliharaan jalan lingkungan kantor,Konstruksi,E-Purchasing,95598000,INV/0025/00201,2026-05-07,lunas,95598000
+PKT-0198,2026-03-30,Umum dan Kepegawaian,VND-0006,Kajian kebutuhan sistem informasi,Konsultansi,Tender,120965000,INV/0006/00198,2026-05-04,lunas,120965000
+PKT-0199,2026-03-31,Sekretariat,VND-0011,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,290068000,INV/0011/00114,2026-05-01,lunas,290068000
+PKT-0200,2026-04-01,Teknologi Informasi,VND-0040,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,10292000,INV/0040/00563,2026-05-13,lunas,10292000
+PKT-0201,2026-04-01,Umum dan Kepegawaian,VND-0005,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,95964000,INV/0005/00204,2026-04-20,lunas,95964000
+PKT-0202,2026-04-02,Perencanaan,VND-0008,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,10902000,INV/0008/00312,2026-04-18,lunas,10902000
+PKT-0203,2026-04-02,Sekretariat,VND-0035,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,4870000,INV/0035/00021,2026-05-08,lunas,4870000
+PKT-0204,2026-04-02,Umum dan Kepegawaian,VND-0038,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,7315000,INV/0038/00184,2026-05-08,lunas,7315000
+PKT-0205,2026-04-02,Umum dan Kepegawaian,VND-0050,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,12319000,INV/0050/00133,2026-04-17,lunas,12319000
+PKT-0206,2026-04-03,Sarana dan Prasarana,VND-0046,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,48697000,INV/0046/00669,2026-04-30,lunas,48697000
+PKT-0207,2026-04-03,Sarana dan Prasarana,VND-0045,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,307256000,INV/0045/00684,2026-04-27,lunas,307256000
+PKT-0208,2026-04-03,Sekretariat,VND-0054,Jasa konsultansi perencanaan,Konsultansi,Tender,649382000,INV/0054/00034,2026-04-19,lunas,649382000
+PKT-0209,2026-04-03,Umum dan Kepegawaian,VND-0026,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,6450000,INV/0026/00167,2026-05-02,lunas,6450000
+PKT-0210,2026-04-03,Umum dan Kepegawaian,VND-0036,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,30447000,INV/0036/00193,2026-05-09,lunas,30447000
+PKT-0211,2026-04-04,Umum dan Kepegawaian,VND-0036,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,94762000,INV/0036/00237,2026-05-10,lunas,94762000
+PKT-0212,2026-04-05,Keuangan,VND-0023,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,17278000,INV/0023/00390,2026-05-06,lunas,17278000
+PKT-0213,2026-04-05,Keuangan,VND-0036,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,409732000,INV/0036/00468,2026-04-25,lunas,409732000
+PKT-0214,2026-04-05,Perencanaan,VND-0037,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,32546000,INV/0037/00355,2026-05-19,lunas,32546000
+PKT-0215,2026-04-05,Umum dan Kepegawaian,VND-0055,Jasa konsultansi perencanaan,Konsultansi,E-Purchasing,619980000,INV/0055/00148,2026-05-15,lunas,619980000
+PKT-0216,2026-04-06,Sekretariat,VND-0050,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,817523000,INV/0050/00057,2026-05-13,lunas,817523000
+PKT-0217,2026-04-06,Teknologi Informasi,VND-0019,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,7718000,INV/0019/00538,2026-04-20,lunas,7718000
+PKT-0218,2026-04-07,Perencanaan,VND-0026,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,3868000,INV/0026/00270,2026-05-08,lunas,3868000
+PKT-0219,2026-04-07,Sarana dan Prasarana,VND-0039,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,81752000,INV/0039/00714,2026-05-11,lunas,81752000
+PKT-0220,2026-04-08,Keuangan,VND-0016,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,9173000,INV/0016/00417,2026-04-27,lunas,9173000
+PKT-0221,2026-04-08,Sarana dan Prasarana,VND-0046,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,91728000,INV/0046/00686,2026-05-12,lunas,91728000
+PKT-0222,2026-04-09,Teknologi Informasi,VND-0001,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,409732000,INV/0001/00593,2026-05-24,lunas,409732000
+PKT-0223,2026-04-10,Teknologi Informasi,VND-0012,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,971628000,INV/0012/00502,2026-05-11,lunas,971628000
+PKT-0224,2026-04-10,Umum dan Kepegawaian,VND-0032,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,17220000,INV/0032/00186,2026-05-13,lunas,17220000
+PKT-0225,2026-04-11,Keuangan,VND-0013,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,183021000,INV/0013/00391,2026-05-10,lunas,183021000
+PKT-0226,2026-04-11,Perencanaan,VND-0007,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,4340000,INV/0007/00292,2026-04-27,lunas,4340000
+PKT-0227,2026-04-12,Perencanaan,VND-0006,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,43401000,INV/0006/00324,2026-05-06,lunas,43401000
+PKT-0228,2026-04-12,Teknologi Informasi,VND-0027,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,14538000,INV/0027/00506,2026-05-13,lunas,14538000
+PKT-0229,2026-04-13,Perencanaan,VND-0056,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,27384000,INV/0056/00241,2026-05-16,lunas,27384000
+PKT-0230,2026-04-13,Perencanaan,VND-0012,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,64938000,INV/0012/00311,2026-05-01,lunas,64938000
+PKT-0231,2026-04-13,Sarana dan Prasarana,VND-0015,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,36517000,INV/0015/00694,2026-05-09,lunas,36517000
+PKT-0232,2026-04-14,Sekretariat,VND-0025,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,5158000,INV/0025/00084,2026-05-13,lunas,5158000
+PKT-0233,2026-04-16,Umum dan Kepegawaian,VND-0030,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,5313000,INV/0030/00234,2026-05-23,lunas,5313000
+PKT-0234,2026-04-17,Keuangan,VND-0034,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,172783000,INV/0034/00377,2026-05-13,lunas,172783000
+PKT-0235,2026-04-17,Perencanaan,VND-0027,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,57876000,INV/0027/00262,2026-05-11,lunas,57876000
+PKT-0236,2026-04-18,Sekretariat,VND-0016,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,6494000,INV/0016/00079,2026-05-22,lunas,6494000
+PKT-0237,2026-04-19,Keuangan,VND-0054,Jasa konsultansi perencanaan,Konsultansi,Tender,917276000,INV/0054/00392,2026-05-25,lunas,917276000
+PKT-0238,2026-04-19,Sekretariat,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,9716000,INV/0032/00052,2026-05-31,lunas,9716000
+PKT-0239,2026-04-19,Umum dan Kepegawaian,VND-0027,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,57751000,INV/0027/00240,2026-05-04,lunas,57751000
+PKT-0240,2026-04-20,Umum dan Kepegawaian,VND-0030,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,378197000,INV/0030/00164,2026-05-11,lunas,378197000
+PKT-0241,2026-04-21,Keuangan,VND-0007,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,244062000,INV/0007/00399,2026-05-28,lunas,244062000
+PKT-0242,2026-04-22,Perencanaan,VND-0035,Pembangunan pagar kantor,Konstruksi,E-Purchasing,81752000,INV/0035/00351,2026-06-05,lunas,81752000
+PKT-0243,2026-04-23,Perencanaan,VND-0007,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,2175000,INV/0007/00326,2026-06-03,lunas,2175000
+PKT-0244,2026-04-23,Umum dan Kepegawaian,VND-0010,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,53650000,INV/0010/00125,2026-06-04,lunas,53650000
+PKT-0245,2026-04-25,Keuangan,VND-0020,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,4597000,INV/0020/00437,2026-06-01,lunas,4597000
+PKT-0246,2026-04-26,Keuangan,VND-0028,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,1372000,INV/0028/00431,2026-05-25,lunas,1372000
+PKT-0247,2026-04-26,Umum dan Kepegawaian,VND-0052,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,5633000,INV/0052/00183,2026-06-01,lunas,5633000
+PKT-0248,2026-04-26,Umum dan Kepegawaian,VND-0052,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,11682000,INV/0052/00180,2026-05-13,lunas,11682000
+PKT-0249,2026-04-27,Keuangan,VND-0021,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,1728000,INV/0021/00476,2026-05-28,lunas,1728000
+PKT-0250,2026-04-27,Keuangan,VND-0007,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,244062000,INV/0007/00741,2026-05-31,lunas,244062000
+PKT-0251,2026-04-27,Perencanaan,VND-0017,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,23041000,INV/0017/00339,2026-05-18,lunas,23041000
+PKT-0252,2026-04-27,Perencanaan,VND-0042,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,86596000,INV/0042/00346,2026-05-28,lunas,86596000
+PKT-0253,2026-04-27,Teknologi Informasi,VND-0013,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,29007000,INV/0013/00507,2026-05-15,lunas,29007000
+PKT-0254,2026-04-28,Teknologi Informasi,VND-0040,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,102920000,INV/0040/00569,2026-06-04,lunas,102920000
+PKT-0255,2026-04-29,Sarana dan Prasarana,VND-0058,Pemeliharaan jalan lingkungan kantor,Konstruksi,Tender,578762000,INV/0058/00671,2026-06-09,lunas,578762000
+PKT-0256,2026-04-29,Sekretariat,VND-0046,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,865964000,INV/0046/00071,2026-06-11,lunas,865964000
+PKT-0257,2026-04-30,Keuangan,VND-0042,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,10292000,INV/0042/00415,2026-05-31,lunas,10292000
+PKT-0258,2026-05-01,Sekretariat,VND-0023,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,32546000,INV/0023/00062,2026-06-01,lunas,32546000
+PKT-0259,2026-05-02,Keuangan,VND-0013,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,12957000,INV/0013/00467,2026-05-31,lunas,12957000
+PKT-0260,2026-05-02,Umum dan Kepegawaian,VND-0045,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,28313000,INV/0045/00158,2026-06-14,lunas,28313000
+PKT-0261,2026-05-03,Perencanaan,VND-0014,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,153993000,INV/0014/00357,2026-06-09,lunas,153993000
+PKT-0262,2026-05-03,Umum dan Kepegawaian,VND-0013,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,5116000,INV/0013/00162,2026-05-23,lunas,5116000
+PKT-0263,2026-05-04,Keuangan,VND-0021,Jasa konsultansi perencanaan,Konsultansi,Tender,129569000,INV/0021/00445,2026-05-28,lunas,129569000
+PKT-0264,2026-05-04,Keuangan,VND-0055,Pemeliharaan jalan lingkungan kantor,Konstruksi,Tender,817523000,INV/0055/00404,2026-05-30,lunas,817523000
+PKT-0265,2026-05-04,Perencanaan,VND-0040,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,193865000,INV/0040/00343,2026-05-30,lunas,193865000
+PKT-0266,2026-05-04,Sekretariat,VND-0008,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,64938000,INV/0008/00044,2026-06-06,lunas,64938000
+PKT-0267,2026-05-04,Teknologi Informasi,VND-0043,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,24406000,INV/0043/00577,2026-06-18,lunas,24406000
+PKT-0268,2026-05-05,Teknologi Informasi,VND-0018,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,68786000,INV/0018/00594,2026-06-11,lunas,68786000
+PKT-0269,2026-05-06,Umum dan Kepegawaian,VND-0006,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,44160000,INV/0006/00139,2026-05-27,lunas,44160000
+PKT-0270,2026-05-07,Umum dan Kepegawaian,VND-0039,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,3640000,INV/0039/00131,2026-05-21,lunas,3640000
+PKT-0271,2026-05-08,Sekretariat,VND-0045,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,21752000,INV/0045/00017,2026-06-03,lunas,21752000
+PKT-0272,2026-05-08,Sekretariat,VND-0015,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,307256000,INV/0015/00095,2026-05-27,lunas,307256000
+PKT-0273,2026-05-10,Sarana dan Prasarana,VND-0032,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,16546000,INV/0032/00761,2026-05-29,lunas,16546000
+PKT-0274,2026-05-11,Keuangan,VND-0052,Jasa pengawasan pekerjaan,Konsultansi,Tender,122321000,INV/0052/00479,2026-05-30,lunas,122321000
+PKT-0275,2026-05-11,Perencanaan,VND-0043,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,230409000,INV/0043/00278,2026-06-03,lunas,230409000
+PKT-0276,2026-05-11,Umum dan Kepegawaian,VND-0047,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,6305000,INV/0047/00149,2026-06-11,lunas,6305000
+PKT-0277,2026-05-11,Umum dan Kepegawaian,VND-0039,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,7715000,INV/0039/00128,2026-06-12,lunas,7715000
+PKT-0278,2026-05-11,Umum dan Kepegawaian,VND-0004,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,8521000,INV/0004/00166,2026-06-10,lunas,8521000
+PKT-0279,2026-05-12,Keuangan,VND-0054,Jasa konsultansi perencanaan,Konsultansi,E-Purchasing,386812000,INV/0054/00440,2026-06-02,lunas,386812000
+PKT-0280,2026-05-12,Sarana dan Prasarana,VND-0002,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,3255000,INV/0002/00614,2026-06-04,lunas,3255000
+PKT-0281,2026-05-12,Sarana dan Prasarana,VND-0002,Pembangunan pagar kantor,Konstruksi,Tender,546387000,INV/0002/00604,2026-05-31,lunas,546387000
+PKT-0282,2026-05-14,Keuangan,VND-0059,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,546387000,INV/0059/00363,2026-06-15,lunas,546387000
+PKT-0283,2026-05-14,Sekretariat,VND-0042,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,51582000,INV/0042/00073,2026-06-25,lunas,51582000
+PKT-0284,2026-05-16,Keuangan,VND-0041,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,2054000,INV/0041/00387,2026-06-13,lunas,2054000
+PKT-0285,2026-05-16,Keuangan,VND-0017,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,515822000,INV/0017/00400,2026-06-16,lunas,515822000
+PKT-0286,2026-05-16,Umum dan Kepegawaian,VND-0009,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,81663000,INV/0009/00142,2026-06-06,lunas,81663000
+PKT-0287,2026-05-16,Umum dan Kepegawaian,VND-0045,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,117253000,INV/0045/00238,2026-06-17,lunas,117253000
+PKT-0288,2026-05-17,Keuangan,VND-0033,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,486968000,INV/0033/00383,2026-06-04,lunas,486968000
+PKT-0289,2026-05-17,Sekretariat,VND-0015,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,307256000,INV/0015/00742,2026-05-29,lunas,307256000
+PKT-0290,2026-05-18,Umum dan Kepegawaian,VND-0018,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,5259000,INV/0018/00213,2026-06-04,lunas,5259000
+PKT-0291,2026-05-19,Umum dan Kepegawaian,VND-0035,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,3450000,INV/0035/00211,2026-06-13,lunas,3450000
+PKT-0292,2026-05-19,Umum dan Kepegawaian,VND-0032,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,31971000,INV/0032/00225,2026-07-02,lunas,31971000
+PKT-0293,2026-05-19,Umum dan Kepegawaian,VND-0045,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,43956000,INV/0045/00199,2026-06-24,lunas,43956000
+PKT-0294,2026-05-20,Sekretariat,VND-0006,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,24406000,INV/0006/00094,2026-06-28,lunas,24406000
+PKT-0295,2026-05-22,Sekretariat,VND-0006,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,1728000,INV/0006/00110,2026-07-02,lunas,1728000
+PKT-0296,2026-05-22,Teknologi Informasi,VND-0059,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,38681000,INV/0059/00487,2026-06-11,lunas,38681000
+PKT-0297,2026-05-23,Sarana dan Prasarana,VND-0036,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,817523000,INV/0036/00703,2026-06-14,lunas,817523000
+PKT-0298,2026-05-24,Perencanaan,VND-0050,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,1223000,INV/0050/00245,2026-06-17,lunas,1223000
+PKT-0299,2026-05-24,Sekretariat,VND-0038,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,54639000,INV/0038/00068,2026-07-04,lunas,54639000
+PKT-0300,2026-05-24,Umum dan Kepegawaian,VND-0057,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,5555000,INV/0057/00174,2026-06-09,lunas,5555000
+PKT-0301,2026-05-24,Umum dan Kepegawaian,VND-0030,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,93911000,INV/0030/00235,2026-07-02,lunas,93911000
+PKT-0302,2026-05-25,Keuangan,VND-0013,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,1454000,INV/0013/00382,2026-07-03,lunas,1454000
+PKT-0303,2026-05-25,Sarana dan Prasarana,VND-0005,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,6879000,INV/0005/00708,2026-07-01,lunas,6879000
+PKT-0304,2026-05-25,Teknologi Informasi,VND-0050,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,3073000,INV/0050/00560,2026-06-15,lunas,3073000
+PKT-0305,2026-05-25,Umum dan Kepegawaian,VND-0040,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,822103000,INV/0040/00226,2026-07-03,lunas,822103000
+PKT-0306,2026-05-28,Sekretariat,VND-0057,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,14538000,INV/0057/00004,2026-06-29,lunas,14538000
+PKT-0307,2026-05-28,Teknologi Informasi,VND-0005,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,8175000,INV/0005/00541,2026-06-30,lunas,8175000
+PKT-0308,2026-05-28,Teknologi Informasi,VND-0039,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,86596000,INV/0039/00572,2026-06-19,lunas,86596000
+PKT-0309,2026-05-29,Keuangan,VND-0009,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,30726000,INV/0009/00421,2026-06-22,lunas,30726000
+PKT-0310,2026-05-29,Sarana dan Prasarana,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,17588000,INV/0032/00757,2026-06-13,lunas,17588000
+PKT-0311,2026-05-30,Keuangan,VND-0010,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,153993000,INV/0010/00413,2026-07-04,lunas,153993000
+PKT-0312,2026-05-30,Sekretariat,VND-0053,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,1540000,INV/0053/00092,2026-06-24,lunas,1540000
+PKT-0313,2026-05-31,Perencanaan,VND-0004,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,4097000,INV/0004/00308,2026-07-08,lunas,4097000
+PKT-0314,2026-05-31,Sekretariat,VND-0033,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,1029000,INV/0033/00007,2026-07-01,lunas,1029000
+PKT-0315,2026-06-01,Sarana dan Prasarana,VND-0012,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,23041000,INV/0012/00620,2026-06-17,lunas,23041000
+PKT-0316,2026-06-02,Keuangan,VND-0051,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,72862000,INV/0051/00429,2026-07-09,lunas,72862000
+PKT-0317,2026-06-02,Umum dan Kepegawaian,VND-0020,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,4573000,INV/0020/00153,2026-07-01,lunas,4573000
+PKT-0318,2026-06-03,Perencanaan,VND-0049,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,8175000,INV/0049/00319,2026-07-17,lunas,8175000
+PKT-0319,2026-06-03,Teknologi Informasi,VND-0036,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,16312000,INV/0036/00584,2026-06-17,lunas,16312000
+PKT-0320,2026-06-04,Sekretariat,VND-0015,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,2901000,INV/0015/00046,2026-06-26,lunas,2901000
+PKT-0321,2026-06-04,Umum dan Kepegawaian,VND-0051,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,2487000,INV/0051/00130,2026-07-19,lunas,2487000
+PKT-0322,2026-06-05,Perencanaan,VND-0034,Pembangunan pagar kantor,Konstruksi,E-Purchasing,24406000,INV/0034/00251,2026-07-10,lunas,24406000
+PKT-0323,2026-06-05,Sekretariat,VND-0020,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,61306000,INV/0020/00023,2026-07-02,lunas,61306000
+PKT-0324,2026-06-05,Sekretariat,VND-0047,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,129569000,INV/0047/00061,2026-07-16,lunas,129569000
+PKT-0325,2026-06-05,Umum dan Kepegawaian,VND-0004,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,97523000,INV/0004/00207,2026-07-20,lunas,97523000
+PKT-0326,2026-06-06,Sekretariat,VND-0016,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,45973000,INV/0016/00102,2026-07-14,lunas,45973000
+PKT-0327,2026-06-06,Umum dan Kepegawaian,VND-0050,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,23189000,INV/0050/00123,2026-06-29,lunas,23189000
+PKT-0328,2026-06-07,Perencanaan,VND-0019,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,30726000,INV/0019/00333,2026-07-15,lunas,30726000
+PKT-0329,2026-06-07,Sekretariat,VND-0037,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,5788000,INV/0037/00043,2026-07-07,lunas,5788000
+PKT-0330,2026-06-07,Teknologi Informasi,VND-0020,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,193865000,INV/0020/00552,2026-06-28,lunas,193865000
+PKT-0331,2026-06-08,Sarana dan Prasarana,VND-0032,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,11751000,INV/0032/00752,2026-07-23,lunas,11751000
+PKT-0332,2026-06-08,Sarana dan Prasarana,VND-0048,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,32546000,INV/0048/00705,2026-07-06,lunas,32546000
+PKT-0333,2026-06-08,Teknologi Informasi,VND-0019,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,19387000,INV/0019/00513,2026-07-02,lunas,19387000
+PKT-0334,2026-06-08,Teknologi Informasi,VND-0060,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,72862000,INV/0060/00501,2026-07-09,lunas,72862000
+PKT-0335,2026-06-08,Umum dan Kepegawaian,VND-0003,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,43761000,INV/0003/00165,2026-07-12,lunas,43761000
+PKT-0336,2026-06-09,Perencanaan,VND-0007,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,5158000,INV/0007/00348,2026-06-28,lunas,5158000
+PKT-0337,2026-06-09,Sarana dan Prasarana,VND-0017,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,2304000,INV/0017/00681,2026-07-23,lunas,2304000
+PKT-0338,2026-06-09,Sarana dan Prasarana,VND-0030,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,6131000,INV/0030/00662,2026-06-24,lunas,6131000
+PKT-0339,2026-06-10,Sarana dan Prasarana,VND-0036,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,230409000,INV/0036/00698,2026-07-07,lunas,230409000
+PKT-0340,2026-06-10,Sekretariat,VND-0026,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,29007000,INV/0026/00054,2026-06-24,lunas,29007000
+PKT-0341,2026-06-10,Teknologi Informasi,VND-0021,Kajian kebutuhan sistem informasi,Konsultansi,E-Purchasing,578762000,INV/0021/00550,2026-06-26,lunas,578762000
+PKT-0342,2026-06-11,Teknologi Informasi,VND-0058,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,1728000,INV/0058/00497,2026-07-03,lunas,1728000
+PKT-0343,2026-06-11,Teknologi Informasi,VND-0050,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,865964000,INV/0050/00568,2026-07-25,lunas,865964000
+PKT-0344,2026-06-11,Umum dan Kepegawaian,VND-0059,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,41059000,INV/0059/00137,2026-07-04,lunas,41059000
+PKT-0345,2026-06-12,Keuangan,VND-0047,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,21752000,INV/0047/00443,2026-07-03,lunas,21752000
+PKT-0346,2026-06-12,Sarana dan Prasarana,VND-0032,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,14264000,INV/0032/00753,2026-07-03,lunas,14264000
+PKT-0347,2026-06-12,Teknologi Informasi,VND-0013,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,9716000,INV/0013/00566,2026-07-01,lunas,9716000
+PKT-0348,2026-06-12,Teknologi Informasi,VND-0014,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,10902000,INV/0014/00559,2026-07-08,lunas,10902000
+PKT-0349,2026-06-12,Umum dan Kepegawaian,VND-0036,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,56480000,INV/0036/00152,2026-06-26,lunas,56480000
+PKT-0350,2026-06-13,Perencanaan,VND-0048,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,163117000,INV/0048/00309,2026-07-09,lunas,163117000
+PKT-0351,2026-06-13,Sekretariat,VND-0027,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,2738000,INV/0027/00018,2026-07-23,lunas,2738000
+PKT-0352,2026-06-14,Umum dan Kepegawaian,VND-0054,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,39657000,INV/0054/00161,2026-07-18,lunas,39657000
+PKT-0353,2026-06-15,Sekretariat,VND-0006,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,2585000,INV/0006/00109,2026-07-18,lunas,2585000
+PKT-0354,2026-06-15,Teknologi Informasi,VND-0037,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,61306000,INV/0037/00536,2026-07-21,lunas,61306000
+PKT-0355,2026-06-15,Teknologi Informasi,VND-0051,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,307256000,INV/0051/00582,2026-07-26,lunas,307256000
+PKT-0356,2026-06-15,Umum dan Kepegawaian,VND-0056,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,7658000,INV/0056/00132,2026-07-25,lunas,7658000
+PKT-0357,2026-06-15,Umum dan Kepegawaian,VND-0040,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,724391000,INV/0040/00196,2026-07-05,lunas,724391000
+PKT-0358,2026-06-17,Sekretariat,VND-0057,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,12232000,INV/0057/00067,2026-07-15,lunas,12232000
+PKT-0359,2026-06-18,Keuangan,VND-0018,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,115478000,INV/0018/00454,2026-07-12,lunas,115478000
+PKT-0360,2026-06-18,Teknologi Informasi,VND-0012,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,546387000,INV/0012/00516,2026-07-14,lunas,546387000
+PKT-0361,2026-06-18,Umum dan Kepegawaian,VND-0011,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,561411000,INV/0011/00192,2026-08-02,lunas,561411000
+PKT-0362,2026-06-19,Keuangan,VND-0041,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,5158000,INV/0041/00472,2026-07-23,lunas,5158000
+PKT-0363,2026-06-19,Sarana dan Prasarana,VND-0008,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,649382000,INV/0008/00647,2026-07-17,lunas,649382000
+PKT-0364,2026-06-20,Sarana dan Prasarana,VND-0032,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,13788000,INV/0032/00746,2026-07-10,lunas,13788000
+PKT-0365,2026-06-21,Sekretariat,VND-0028,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,193865000,INV/0028/00119,2026-07-13,lunas,193865000
+PKT-0366,2026-06-22,Sekretariat,VND-0055,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,109018000,INV/0055/00098,2026-07-08,lunas,109018000
+PKT-0367,2026-06-22,Teknologi Informasi,VND-0057,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,109018000,INV/0057/00570,2026-08-04,lunas,109018000
+PKT-0368,2026-06-22,Umum dan Kepegawaian,VND-0004,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,270599000,INV/0004/00227,2026-07-23,lunas,270599000
+PKT-0369,2026-06-23,Sarana dan Prasarana,VND-0019,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,2901000,INV/0019/00665,2026-07-24,lunas,2901000
+PKT-0370,2026-06-23,Sekretariat,VND-0059,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,687860000,INV/0059/00077,2026-07-20,lunas,687860000
+PKT-0371,2026-06-23,Teknologi Informasi,VND-0052,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,15399000,INV/0052/00540,2026-07-07,lunas,15399000
+PKT-0372,2026-06-24,Keuangan,VND-0024,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,578762000,INV/0024/00409,2026-07-24,lunas,578762000
+PKT-0373,2026-06-24,Sarana dan Prasarana,VND-0008,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,3868000,INV/0008/00670,2026-07-21,lunas,3868000
+PKT-0374,2026-06-24,Sarana dan Prasarana,VND-0057,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,459727000,INV/0057/00644,2026-07-10,lunas,459727000
+PKT-0375,2026-06-24,Sarana dan Prasarana,VND-0018,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,515822000,INV/0018/00633,2026-08-03,lunas,515822000
+PKT-0376,2026-06-25,Sekretariat,VND-0053,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,10902000,INV/0053/00085,2026-08-09,lunas,10902000
+PKT-0377,2026-06-26,Keuangan,VND-0044,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,3652000,INV/0044/00372,2026-07-20,lunas,3652000
+PKT-0378,2026-06-26,Perencanaan,VND-0045,Kajian kebutuhan sistem informasi,Konsultansi,Tender,172783000,INV/0045/00277,2026-07-16,lunas,172783000
+PKT-0379,2026-06-26,Sarana dan Prasarana,VND-0032,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,14977000,INV/0032/00768,2026-07-29,lunas,14977000
+PKT-0380,2026-06-26,Sekretariat,VND-0024,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,36517000,INV/0024/00009,2026-07-22,lunas,36517000
+PKT-0381,2026-06-26,Teknologi Informasi,VND-0031,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,12232000,INV/0031/00544,2026-07-18,lunas,12232000
+PKT-0382,2026-06-27,Keuangan,VND-0017,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,1223000,INV/0017/00384,2026-07-27,lunas,1223000
+PKT-0383,2026-06-27,Teknologi Informasi,VND-0006,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,51582000,INV/0006/00494,2026-07-25,lunas,51582000
+PKT-0384,2026-06-27,Umum dan Kepegawaian,VND-0059,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,12914000,INV/0059/00189,2026-07-14,lunas,12914000
+PKT-0385,2026-06-28,Perencanaan,VND-0029,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,515822000,INV/0029/00298,2026-07-20,lunas,515822000
+PKT-0386,2026-06-28,Sarana dan Prasarana,VND-0051,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,3652000,INV/0051/00679,2026-08-12,lunas,3652000
+PKT-0387,2026-06-28,Teknologi Informasi,VND-0001,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,36517000,INV/0001/00599,2026-08-10,lunas,36517000
+PKT-0388,2026-06-28,Umum dan Kepegawaian,VND-0028,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,6253000,INV/0028/00121,2026-08-11,lunas,6253000
+PKT-0389,2026-06-29,Perencanaan,VND-0058,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,16312000,INV/0058/00338,2026-07-22,lunas,16312000
+PKT-0390,2026-06-29,Teknologi Informasi,VND-0040,Pembangunan pagar kantor,Konstruksi,E-Purchasing,1830000,INV/0040/00583,2026-08-07,lunas,1830000
+PKT-0391,2026-06-30,Sekretariat,VND-0028,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,30726000,INV/0028/00104,2026-07-18,lunas,30726000
+PKT-0392,2026-07-02,Teknologi Informasi,VND-0018,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,54639000,INV/0018/00562,2026-08-03,lunas,54639000
+PKT-0393,2026-07-03,Perencanaan,VND-0038,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,3255000,INV/0038/00302,2026-08-12,lunas,3255000
+PKT-0394,2026-07-03,Teknologi Informasi,VND-0020,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,325462000,INV/0020/00492,2026-08-03,lunas,325462000
+PKT-0395,2026-07-04,Perencanaan,VND-0019,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,1155000,INV/0019/00289,2026-08-10,lunas,1155000
+PKT-0396,2026-07-05,Keuangan,VND-0031,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,54639000,INV/0031/00422,2026-08-05,lunas,54639000
+PKT-0397,2026-07-05,Sarana dan Prasarana,VND-0032,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,14239000,INV/0032/00760,2026-07-22,lunas,14239000
+PKT-0398,2026-07-06,Perencanaan,VND-0056,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,865964000,INV/0056/00274,2026-08-19,lunas,865964000
+PKT-0399,2026-07-06,Teknologi Informasi,VND-0019,Rehabilitasi ruang kerja,Konstruksi,Tender,687860000,INV/0019/00585,2026-08-04,lunas,687860000
+PKT-0400,2026-07-06,Umum dan Kepegawaian,VND-0051,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,57101000,INV/0051/00178,2026-08-11,lunas,57101000
+PKT-0401,2026-07-07,Sarana dan Prasarana,VND-0059,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,9173000,INV/0059/00712,2026-07-24,lunas,9173000
+PKT-0402,2026-07-07,Umum dan Kepegawaian,VND-0006,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,680005000,INV/0006/00208,2026-08-20,lunas,680005000
+PKT-0403,2026-07-08,Sarana dan Prasarana,VND-0029,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,365174000,INV/0029/00720,2026-08-12,lunas,365174000
+PKT-0404,2026-07-09,Keuangan,VND-0016,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,5464000,INV/0016/00457,2026-07-27,lunas,5464000
+PKT-0405,2026-07-09,Perencanaan,VND-0008,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,8660000,INV/0008/00288,2026-08-06,lunas,8660000
+PKT-0406,2026-07-09,Perencanaan,VND-0011,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,386812000,INV/0011/00345,2026-08-12,lunas,386812000
+PKT-0407,2026-07-10,Sekretariat,VND-0004,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,1631000,INV/0004/00006,2026-08-05,lunas,1631000
+PKT-0408,2026-07-12,Keuangan,VND-0045,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,205353000,INV/0045/00361,2026-08-22,lunas,205353000
+PKT-0409,2026-07-12,Sarana dan Prasarana,VND-0029,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,258523000,INV/0029/00634,2026-07-28,lunas,258523000
+PKT-0410,2026-07-12,Sekretariat,VND-0003,Kajian kebutuhan sistem informasi,Konsultansi,Tender,172783000,INV/0003/00082,2026-08-09,lunas,172783000
+PKT-0411,2026-07-13,Keuangan,VND-0026,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,102920000,INV/0026/00402,2026-08-24,lunas,102920000
+PKT-0412,2026-07-13,Sarana dan Prasarana,VND-0027,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,3447000,INV/0027/00717,2026-08-06,lunas,3447000
+PKT-0413,2026-07-14,Perencanaan,VND-0033,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,15399000,INV/0033/00323,2026-08-28,lunas,15399000
+PKT-0414,2026-07-14,Perencanaan,VND-0056,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,29007000,INV/0056/00336,2026-08-06,lunas,29007000
+PKT-0415,2026-07-14,Teknologi Informasi,VND-0025,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,2175000,INV/0025/00505,2026-08-27,lunas,2175000
+PKT-0416,2026-07-14,Umum dan Kepegawaian,VND-0011,Rehabilitasi ruang kerja,Konstruksi,E-Purchasing,47016000,INV/0011/00232,2026-08-16,lunas,47016000
+PKT-0417,2026-07-14,Umum dan Kepegawaian,VND-0043,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,86194000,INV/0043/00191,2026-08-03,lunas,86194000
+PKT-0418,2026-07-16,Keuangan,VND-0050,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,1296000,INV/0050/00385,2026-08-20,lunas,1296000
+PKT-0419,2026-07-17,Sekretariat,VND-0042,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,1830000,INV/0042/00080,2026-08-19,lunas,1830000
+PKT-0420,2026-07-17,Teknologi Informasi,VND-0054,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,4870000,INV/0054/00532,2026-08-04,lunas,4870000
+PKT-0421,2026-07-17,Teknologi Informasi,VND-0011,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,45973000,INV/0011/00520,2026-08-09,lunas,45973000
+PKT-0422,2026-07-18,Sarana dan Prasarana,VND-0004,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,25852000,INV/0004/00610,2026-08-17,lunas,25852000
+PKT-0423,2026-07-18,Sarana dan Prasarana,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,72862000,INV/0032/00704,2026-08-20,lunas,72862000
+PKT-0424,2026-07-18,Sekretariat,VND-0059,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,72862000,INV/0059/00058,2026-08-25,lunas,72862000
+PKT-0425,2026-07-18,Umum dan Kepegawaian,VND-0029,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,15344000,INV/0029/00212,2026-08-17,lunas,15344000
+PKT-0426,2026-07-18,Umum dan Kepegawaian,VND-0012,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,48622000,INV/0012/00173,2026-08-14,lunas,48622000
+PKT-0427,2026-07-19,Perencanaan,VND-0020,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,2441000,INV/0020/00250,2026-08-06,lunas,2441000
+PKT-0428,2026-07-19,Perencanaan,VND-0039,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,109018000,INV/0039/00297,2026-08-19,lunas,109018000
+PKT-0429,2026-07-19,Teknologi Informasi,VND-0027,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,1296000,INV/0027/00588,2026-08-20,lunas,1296000
+PKT-0430,2026-07-19,Teknologi Informasi,VND-0033,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,13725000,INV/0033/00519,2026-08-12,lunas,13725000
+PKT-0431,2026-07-19,Umum dan Kepegawaian,VND-0052,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,559382000,INV/0052/00122,2026-08-08,lunas,559382000
+PKT-0432,2026-07-20,Teknologi Informasi,VND-0025,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,129569000,INV/0025/00488,2026-08-09,lunas,129569000
+PKT-0433,2026-99-99,Keuangan,VND-0045,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,205353000,INV/0045/00361,2026-08-27,lunas,205353000
+PKT-0434,2026-07-22,Sarana dan Prasarana,VND-0032,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,13740000,INV/0032/00766,2026-08-11,lunas,13740000
+PKT-0435,2026-07-23,Keuangan,VND-0031,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,97163000,INV/0031/00439,2026-08-18,lunas,97163000
+PKT-0436,2026-07-23,Umum dan Kepegawaian,VND-0049,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,674685000,INV/0049/00138,2026-08-25,lunas,674685000
+PKT-0437,2026-07-24,Sekretariat,VND-0016,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,91728000,INV/0016/00003,2026-08-29,lunas,91728000
+PKT-0438,2026-07-25,Keuangan,VND-0029,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,8175000,INV/0029/00416,2026-09-05,lunas,8175000
+PKT-0439,2026-07-26,Keuangan,VND-0005,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,4340000,INV/0005/00418,2026-08-12,lunas,4340000
+PKT-0440,2026-07-26,Keuangan,VND-0006,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,6879000,INV/0006/00419,2026-08-25,lunas,6879000
+PKT-0441,2026-07-26,Keuangan,VND-0027,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,27384000,INV/0027/00368,2026-09-08,lunas,27384000
+PKT-0442,2026-07-26,Keuangan,VND-0055,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,29007000,INV/0055/00370,2026-08-16,lunas,29007000
+PKT-0443,2026-07-26,Sekretariat,VND-0012,Kajian kebutuhan sistem informasi,Konsultansi,E-Purchasing,122321000,INV/0012/00035,2026-08-27,lunas,122321000
+PKT-0444,2026-07-27,Keuangan,VND-0026,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,51582000,INV/0026/00380,2026-08-22,lunas,51582000
+PKT-0445,2026-07-28,Sekretariat,VND-0003,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,2304000,INV/0003/00010,2026-08-19,lunas,2304000
+PKT-0446,2026-07-28,Umum dan Kepegawaian,VND-0041,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,1577000,INV/0041/00169,2026-08-27,lunas,1577000
+PKT-0447,2026-07-29,Perencanaan,VND-0015,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,546387000,INV/0015/00318,2026-09-02,lunas,546387000
+PKT-0448,2026-07-29,Umum dan Kepegawaian,VND-0055,Pembangunan pagar kantor,Konstruksi,Tender,858792000,INV/0055/00233,2026-08-13,lunas,858792000
+PKT-0449,2026-07-30,Teknologi Informasi,VND-0007,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,11548000,INV/0007/00579,2026-09-06,lunas,11548000
+PKT-0450,2026-08-01,Sekretariat,VND-0025,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,145378000,INV/0025/00070,2026-09-14,lunas,145378000
+PKT-0451,2026-08-01,Umum dan Kepegawaian,VND-0035,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,5439000,INV/0035/00155,2026-08-15,lunas,5439000
+PKT-0452,2026-08-02,Keuangan,VND-0056,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,325462000,INV/0056/00410,2026-08-28,lunas,325462000
+PKT-0453,2026-08-02,Sarana dan Prasarana,VND-0012,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,38681000,INV/0012/00638,2026-08-18,lunas,38681000
+PKT-0454,2026-08-03,Keuangan,VND-0001,Pembangunan pagar kantor,Konstruksi,E-Purchasing,38681000,INV/0001/00388,2026-09-02,lunas,38681000
+PKT-0455,2026-08-03,Keuangan,VND-0020,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,57876000,INV/0020/00426,2026-08-17,lunas,57876000
+PKT-0456,2026-08-03,Sarana dan Prasarana,VND-0025,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,344747000,INV/0025/00648,2026-08-21,lunas,344747000
+PKT-0457,2026-08-03,Sekretariat,VND-0006,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,728618000,INV/0006/00113,2026-09-01,lunas,728618000
+PKT-0458,2026-08-03,Teknologi Informasi,VND-0034,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,2901000,INV/0034/00546,2026-09-06,lunas,2901000
+PKT-0459,2026-08-04,Keuangan,VND-0051,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,344747000,INV/0051/00465,2026-09-04,lunas,344747000
+PKT-0460,2026-08-04,Teknologi Informasi,VND-0045,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,81752000,INV/0045/00591,2026-09-14,lunas,81752000
+PKT-0461,2026-08-05,Perencanaan,VND-0008,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,54639000,INV/0008/00257,2026-09-04,lunas,54639000
+PKT-0462,2026-08-08,Sarana dan Prasarana,VND-0032,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,16512000,INV/0032/00764,2026-09-17,lunas,16512000
+PKT-0463,2026-08-08,Umum dan Kepegawaian,VND-0044,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,2616000,INV/0044/00219,2026-09-03,lunas,2616000
+PKT-0464,2026-08-09,Teknologi Informasi,VND-0014,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,194628000,INV/0014/00733,2026-09-12,lunas,194628000
+PKT-0465,2026-08-10,Sarana dan Prasarana,VND-0024,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,97163000,INV/0024/00697,2026-09-11,lunas,97163000
+PKT-0466,2026-08-11,Keuangan,VND-0013,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,98855000,INV/0013/00737,2026-09-17,lunas,98855000
+PKT-0467,2026-08-11,Umum dan Kepegawaian,VND-0009,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,46847000,INV/0009/00127,2026-09-11,lunas,46847000
+PKT-0468,2026-08-13,Perencanaan,VND-0025,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,45973000,INV/0025/00330,2026-08-27,lunas,45973000
+PKT-0469,2026-08-14,Keuangan,VND-0017,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,9716000,INV/0017/00374,2026-09-20,lunas,9716000
+PKT-0470,2026-08-14,Sarana dan Prasarana,VND-0058,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,2441000,INV/0058/00657,2026-09-06,lunas,2441000
+PKT-0471,2026-08-15,Sarana dan Prasarana,VND-0032,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,13597000,INV/0032/00769,2026-09-02,lunas,13597000
+PKT-0472,2026-08-16,Keuangan,VND-0002,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,3073000,INV/0002/00451,2026-09-23,lunas,3073000
+PKT-0473,2026-08-16,Perencanaan,VND-0018,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,205353000,INV/0018/00269,2026-09-22,lunas,205353000
+PKT-0474,2026-08-16,Teknologi Informasi,VND-0021,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,1155000,INV/0021/00508,2026-09-14,lunas,1155000
+PKT-0475,2026-08-18,Sarana dan Prasarana,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,18443000,INV/0032/00751,2026-09-03,lunas,18443000
+PKT-0476,2026-08-18,Sarana dan Prasarana,VND-0008,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,40973000,INV/0008/00691,2026-10-01,lunas,40973000
+PKT-0477,2026-08-18,Sekretariat,VND-0048,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,16312000,INV/0048/00027,2026-09-14,lunas,16312000
+PKT-0478,2026-08-18,Umum dan Kepegawaian,VND-0021,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,11365000,INV/0021/00230,2026-09-27,lunas,11365000
+PKT-0479,2026-08-19,Sarana dan Prasarana,VND-0027,Pemeliharaan jalan lingkungan kantor,Konstruksi,E-Purchasing,865964000,INV/0027/00699,2026-09-20,lunas,865964000
+PKT-0480,2026-08-20,Keuangan,VND-0011,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,1631000,INV/0011/00371,2026-09-16,lunas,1631000
+PKT-0481,2026-08-20,Teknologi Informasi,VND-0012,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,91728000,INV/0012/00522,2026-09-11,lunas,91728000
+PKT-0482,2026-08-21,Umum dan Kepegawaian,VND-0011,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,7210000,INV/0011/00218,2026-09-16,lunas,7210000
+PKT-0483,2026-08-22,Perencanaan,VND-0043,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,9716000,INV/0043/00344,2026-09-14,lunas,9716000
+PKT-0484,2026-08-22,Sekretariat,VND-0023,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,546387000,INV/0023/00106,2026-09-29,lunas,546387000
+PKT-0485,2026-08-23,Keuangan,VND-0026,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,6494000,INV/0026/00474,2026-09-08,lunas,6494000
+PKT-0486,2026-08-23,Teknologi Informasi,VND-0008,Rehabilitasi ruang kerja,Konstruksi,Tender,486968000,INV/0008/00515,2026-09-14,lunas,486968000
+PKT-0487,2026-08-24,Perencanaan,VND-0003,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,290068000,INV/0003/00358,2026-09-13,lunas,290068000
+PKT-0488,2026-08-24,Sarana dan Prasarana,VND-0024,Jasa konsultansi perencanaan,Konsultansi,Tender,273842000,INV/0024/00650,2026-10-06,lunas,273842000
+PKT-0489,2026-08-24,Sekretariat,VND-0027,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,4597000,INV/0027/00053,2026-09-10,lunas,4597000
+PKT-0490,2026-08-24,Sekretariat,VND-0039,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,7286000,INV/0039/00047,2026-10-03,lunas,7286000
+PKT-0491,2026-08-24,Teknologi Informasi,VND-0036,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,2054000,INV/0036/00592,2026-10-01,lunas,2054000
+PKT-0492,2026-08-25,Perencanaan,VND-0030,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,2738000,INV/0030/00266,2026-09-14,lunas,2738000
+PKT-0493,2026-08-26,Keuangan,VND-0058,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,23041000,INV/0058/00386,2026-09-10,lunas,23041000
+PKT-0494,2026-08-26,Perencanaan,VND-0056,Kajian kebutuhan sistem informasi,Konsultansi,Tender,244062000,INV/0056/00243,2026-09-20,lunas,244062000
+PKT-0495,2026-08-26,Teknologi Informasi,VND-0046,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,20535000,INV/0046/00490,2026-09-11,lunas,20535000
+PKT-0496,2026-08-27,Keuangan,VND-0009,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,728618000,INV/0009/00478,2026-10-03,lunas,728618000
+PKT-0497,2026-08-28,Sarana dan Prasarana,VND-0009,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,217520000,INV/0009/00711,2026-09-21,lunas,217520000
+PKT-0498,2026-08-29,Sarana dan Prasarana,VND-0056,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,21752000,INV/0056/00663,2026-10-07,lunas,21752000
+PKT-0499,2026-08-30,Perencanaan,VND-0010,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,12232000,INV/0010/00314,2026-09-22,lunas,12232000
+PKT-0500,2026-08-30,Sekretariat,VND-0008,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,389355000,INV/0008/00734,2026-10-01,lunas,389355000
+PKT-0501,2026-08-30,Teknologi Informasi,VND-0008,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,1223000,INV/0008/00539,2026-10-09,lunas,1223000
+PKT-0502,2026-08-30,Teknologi Informasi,VND-0006,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,1454000,INV/0006/00567,2026-10-12,lunas,1454000
+PKT-0503,2026-08-31,Sekretariat,VND-0020,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,43401000,INV/0020/00002,2026-09-15,lunas,43401000
+PKT-0504,2026-09-01,Sarana dan Prasarana,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,12640000,INV/0032/00765,2026-10-05,lunas,12640000
+PKT-0505,2026-09-01,Teknologi Informasi,VND-0022,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,3652000,INV/0022/00600,2026-10-07,lunas,3652000
+PKT-0506,2026-09-02,Sarana dan Prasarana,VND-0050,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,150278000,INV/0050/00728,2026-09-20,lunas,150278000
+PKT-0507,2026-09-02,Sekretariat,VND-0052,Pembangunan pagar kantor,Konstruksi,E-Purchasing,971628000,INV/0052/00048,2026-09-29,lunas,971628000
+PKT-0508,2026-09-02,Umum dan Kepegawaian,VND-0050,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,167747000,INV/0050/00181,2026-09-30,lunas,167747000
+PKT-0509,2026-09-03,Sekretariat,VND-0010,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,217520000,INV/0010/00011,2026-09-25,lunas,217520000
+PKT-0510,2026-09-04,Sarana dan Prasarana,VND-0014,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,613056000,INV/0014/00637,2026-10-05,lunas,613056000
+PKT-0511,2026-09-04,Sekretariat,VND-0013,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,578762000,INV/0013/00032,2026-10-08,lunas,578762000
+PKT-0512,2026-09-04,Umum dan Kepegawaian,VND-0016,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,80740000,INV/0016/00216,2026-10-07,lunas,80740000
+PKT-0513,2026-09-05,Perencanaan,VND-0042,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,1296000,INV/0042/00271,2026-09-26,lunas,1296000
+PKT-0514,2026-09-05,Perencanaan,VND-0003,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,36517000,INV/0003/00247,2026-10-01,lunas,36517000
+PKT-0515,2026-09-05,Teknologi Informasi,VND-0055,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,4097000,INV/0055/00504,2026-10-19,lunas,4097000
+PKT-0516,2026-09-05,Umum dan Kepegawaian,VND-0059,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,6776000,INV/0059/00188,2026-10-01,lunas,6776000
+PKT-0517,2026-09-06,Sarana dan Prasarana,VND-0050,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,138142000,INV/0050/00729,2026-10-03,lunas,138142000
+PKT-0518,2026-09-06,Sarana dan Prasarana,VND-0050,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,152707000,INV/0050/00730,2026-09-20,lunas,152707000
+PKT-0519,2026-09-06,Umum dan Kepegawaian,VND-0018,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,3791000,INV/0018/00176,2026-09-28,lunas,3791000
+PKT-0520,2026-09-06,Umum dan Kepegawaian,VND-0037,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,25657000,INV/0037/00202,2026-09-30,lunas,25657000
+PKT-0521,2026-09-07,Keuangan,VND-0052,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,2901000,INV/0052/00425,2026-10-19,lunas,2901000
+PKT-0522,2026-09-07,Keuangan,VND-0025,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,48697000,INV/0025/00362,2026-09-27,lunas,48697000
+PKT-0523,2026-09-08,Sarana dan Prasarana,VND-0050,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,158795000,INV/0050/00731,2026-10-22,lunas,158795000
+PKT-0524,2026-09-08,Sekretariat,VND-0024,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,48697000,INV/0024/00116,2026-10-07,lunas,48697000
+PKT-0525,2026-09-08,Teknologi Informasi,VND-0022,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,18302000,INV/0022/00554,2026-10-11,lunas,18302000
+PKT-0526,2026-09-09,Keuangan,VND-0003,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,40973000,INV/0003/00461,2026-10-17,lunas,40973000
+PKT-0527,2026-09-09,Sarana dan Prasarana,VND-0028,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,57876000,INV/0028/00649,2026-10-06,lunas,57876000
+PKT-0528,2026-09-09,Teknologi Informasi,VND-0035,Jasa konsultansi perencanaan,Konsultansi,E-Purchasing,728618000,INV/0035/00489,2026-10-04,lunas,728618000
+PKT-0529,2026-09-10,Perencanaan,VND-0012,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,20535000,INV/0012/00244,2026-09-27,lunas,20535000
+PKT-0530,2026-09-10,Teknologi Informasi,VND-0009,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,115478000,INV/0009/00590,2026-10-02,lunas,115478000
+PKT-0531,2026-09-11,Sekretariat,VND-0023,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,244062000,INV/0023/00024,2026-10-12,lunas,244062000
+PKT-0532,2026-09-12,Keuangan,VND-0031,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,307256000,INV/0031/00428,2026-09-26,lunas,307256000
+PKT-0533,2026-09-12,Perencanaan,VND-0022,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,10292000,INV/0022/00281,2026-09-29,lunas,10292000
+PKT-0534,2026-09-12,Sarana dan Prasarana,VND-0032,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,15632000,INV/0032/00754,2026-10-26,lunas,15632000
+PKT-0535,2026-09-12,Umum dan Kepegawaian,VND-0044,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,215074000,INV/0044/00229,2026-10-10,lunas,215074000
+PKT-0536,2026-09-13,Sekretariat,VND-0011,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,20535000,INV/0011/00115,2026-10-14,lunas,20535000
+PKT-0537,2026-09-15,Perencanaan,VND-0002,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,3447000,INV/0002/00284,2026-10-24,lunas,3447000
+PKT-0538,2026-09-15,Perencanaan,VND-0045,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,728618000,INV/0045/00263,2026-10-20,lunas,728618000
+PKT-0539,2026-09-15,Sarana dan Prasarana,VND-0032,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,11999000,INV/0032/00748,2026-10-15,lunas,11999000
+PKT-0540,2026-09-16,Sarana dan Prasarana,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,18220000,INV/0032/00745,2026-10-11,lunas,18220000
+PKT-0541,2026-09-16,Sarana dan Prasarana,VND-0041,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,61306000,INV/0041/00639,2026-10-22,lunas,61306000
+PKT-0542,2026-09-16,Teknologi Informasi,VND-0001,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,6131000,INV/0001/00524,2026-10-31,lunas,6131000
+PKT-0543,2026-09-17,Perencanaan,VND-0026,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,115478000,INV/0026/00353,2026-10-01,lunas,115478000
+PKT-0544,2026-09-18,Sekretariat,VND-0050,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,25852000,INV/0050/00045,2026-10-09,lunas,25852000
+PKT-0545,2026-09-18,Umum dan Kepegawaian,VND-0018,Jasa konsultansi perencanaan,Konsultansi,Tender,811423000,INV/0018/00179,2026-10-03,lunas,811423000
+PKT-0546,2026-09-20,Sekretariat,VND-0046,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,23041000,INV/0046/00013,2026-10-23,lunas,23041000
+PKT-0547,2026-09-22,Keuangan,VND-0048,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,68786000,INV/0048/00412,2026-10-11,lunas,68786000
+PKT-0548,2026-09-22,Keuangan,VND-0060,Kajian kebutuhan sistem informasi,Konsultansi,Tender,459727000,INV/0060/00477,2026-10-15,lunas,459727000
+PKT-0549,2026-09-23,Perencanaan,VND-0045,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,14538000,INV/0045/00299,2026-10-27,lunas,14538000
+PKT-0550,2026-09-23,Sekretariat,VND-0052,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,8175000,INV/0052/00081,2026-10-27,lunas,8175000
+PKT-0551,2026-09-24,Sarana dan Prasarana,VND-0050,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,30726000,INV/0050/00616,2026-11-07,lunas,30726000
+PKT-0552,2026-09-25,Teknologi Informasi,VND-0004,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,3255000,INV/0004/00512,2026-10-27,lunas,3255000
+PKT-0553,2026-09-25,Umum dan Kepegawaian,VND-0005,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,8511000,INV/0005/00151,2026-10-27,lunas,8511000
+PKT-0554,2026-09-27,Perencanaan,VND-0033,Jasa konsultansi perencanaan,Konsultansi,Tender,137246000,INV/0033/00317,2026-11-06,lunas,137246000
+PKT-0555,2026-09-27,Perencanaan,VND-0018,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,307256000,INV/0018/00359,2026-10-27,lunas,307256000
+PKT-0556,2026-09-27,Sarana dan Prasarana,VND-0032,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,17526000,INV/0032/00747,2026-11-09,lunas,17526000
+PKT-0557,2026-09-27,Umum dan Kepegawaian,VND-0056,Jasa konsultansi perencanaan,Konsultansi,Tender,947923000,INV/0056/00222,2026-11-06,lunas,947923000
+PKT-0558,2026-09-28,Sarana dan Prasarana,VND-0014,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,5158000,INV/0014/00655,2026-11-11,lunas,5158000
+PKT-0559,2026-09-29,Perencanaan,VND-0037,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,1830000,INV/0037/00276,2026-10-27,lunas,1830000
+PKT-0560,2026-09-29,Teknologi Informasi,VND-0014,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,25852000,INV/0014/00534,2026-10-16,lunas,25852000
+PKT-0561,2026-09-30,Keuangan,VND-0038,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,1029000,INV/0038/00462,2026-10-17,lunas,1029000
+PKT-0562,2026-09-30,Teknologi Informasi,VND-0011,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,2304000,INV/0011/00485,2026-11-01,lunas,2304000
+PKT-0563,2026-10-02,Sarana dan Prasarana,VND-0020,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,86596000,INV/0020/00680,2026-10-24,lunas,86596000
+PKT-0564,2026-10-02,Sarana dan Prasarana,VND-0005,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,244062000,INV/0005/00713,2026-10-28,lunas,244062000
+PKT-0565,2026-10-02,Teknologi Informasi,VND-0032,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,3868000,INV/0032/00491,2026-10-26,lunas,3868000
+PKT-0566,2026-10-02,Umum dan Kepegawaian,VND-0004,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,29668000,INV/0004/00157,2026-11-02,lunas,29668000
+PKT-0567,2026-10-03,Sarana dan Prasarana,VND-0035,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,486968000,INV/0035/00673,2026-11-14,lunas,486968000
+PKT-0568,2026-10-03,Sekretariat,VND-0001,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,2441000,INV/0001/00091,2026-11-03,lunas,2441000
+PKT-0569,2026-10-03,Teknologi Informasi,VND-0038,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,5464000,INV/0038/00574,2026-11-01,lunas,5464000
+PKT-0570,2026-10-03,Teknologi Informasi,VND-0008,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,344747000,INV/0008/00499,2026-11-06,lunas,344747000
+PKT-0571,2026-10-04,Keuangan,VND-0007,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,163117000,INV/0007/00435,2026-11-04,lunas,163117000
+PKT-0572,2026-10-04,Keuangan,VND-0029,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,865964000,INV/0029/00471,2026-11-07,lunas,865964000
+PKT-0573,2026-10-04,Perencanaan,VND-0055,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,11548000,INV/0055/00303,2026-10-18,lunas,11548000
+PKT-0574,2026-10-05,Keuangan,VND-0024,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,12232000,INV/0024/00367,2026-11-05,lunas,12232000
+PKT-0575,2026-10-05,Sarana dan Prasarana,VND-0032,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,18320000,INV/0032/00770,2026-11-04,lunas,18320000
+PKT-0576,2026-10-05,Sarana dan Prasarana,VND-0044,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,24406000,INV/0044/00618,2026-11-13,lunas,24406000
+PKT-0577,2026-10-06,Keuangan,VND-0044,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,3447000,INV/0044/00458,2026-10-29,lunas,3447000
+PKT-0578,2026-10-06,Keuangan,VND-0050,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,109018000,INV/0050/00411,2026-11-11,lunas,109018000
+PKT-0579,2026-10-06,Perencanaan,VND-0041,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,1029000,INV/0041/00325,2026-11-02,lunas,1029000
+PKT-0580,2026-10-06,Sarana dan Prasarana,VND-0006,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,8175000,INV/0006/00695,2026-11-14,lunas,8175000
+PKT-0581,2026-10-06,Sarana dan Prasarana,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,11681000,INV/0032/00763,2026-11-18,lunas,11681000
+PKT-0582,2026-10-06,Sekretariat,VND-0036,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,8660000,INV/0036/00028,2026-10-28,lunas,8660000
+PKT-0583,2026-10-06,Sekretariat,VND-0009,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,17278000,INV/0009/00060,2026-10-20,lunas,17278000
+PKT-0584,2026-10-06,Teknologi Informasi,VND-0035,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,30726000,INV/0035/00483,2026-11-05,lunas,30726000
+PKT-0585,2026-10-07,Sarana dan Prasarana,VND-0030,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,5464000,INV/0030/00641,2026-11-07,lunas,5464000
+PKT-0586,2026-10-07,Sarana dan Prasarana,VND-0032,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,14286000,INV/0032/00775,2026-11-16,lunas,14286000
+PKT-0587,2026-10-07,Sarana dan Prasarana,VND-0032,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,15370000,INV/0032/00749,2026-10-23,lunas,15370000
+PKT-0588,2026-10-07,Sekretariat,VND-0056,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,102920000,INV/0056/00059,2026-10-28,lunas,102920000
+PKT-0589,2026-10-07,Sekretariat,VND-0049,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,153993000,INV/0049/00103,2026-10-26,lunas,153993000
+PKT-0590,2026-10-08,Keuangan,VND-0013,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,7718000,INV/0013/00453,2026-11-02,lunas,7718000
+PKT-0591,2026-10-08,Keuangan,VND-0024,Pembangunan pagar kantor,Konstruksi,E-Purchasing,18302000,INV/0024/00394,2026-11-11,lunas,18302000
+PKT-0592,2026-10-08,Sarana dan Prasarana,VND-0027,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,3073000,INV/0027/00677,2026-10-23,lunas,3073000
+PKT-0593,2026-10-08,Sekretariat,VND-0034,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,3447000,INV/0034/00087,2026-10-26,lunas,3447000
+PKT-0594,2026-10-09,Keuangan,VND-0013,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,24406000,INV/0013/00364,2026-10-23,lunas,24406000
+PKT-0595,2026-10-10,Perencanaan,VND-0041,Rehabilitasi ruang kerja,Konstruksi,Tender,459727000,INV/0041/00335,2026-11-12,lunas,459727000
+PKT-0596,2026-10-10,Teknologi Informasi,VND-0012,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,217520000,INV/0012/00587,2026-11-01,lunas,217520000
+PKT-0597,2026-10-11,Teknologi Informasi,VND-0031,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,2441000,INV/0031/00575,2026-10-29,lunas,2441000
+PKT-0598,2026-10-12,Perencanaan,VND-0026,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,7286000,INV/0026/00282,2026-10-31,lunas,7286000
+PKT-0599,2026-10-14,Perencanaan,VND-0013,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,344747000,INV/0013/00300,2026-11-15,lunas,344747000
+PKT-0600,2026-10-15,Perencanaan,VND-0011,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,917276000,INV/0011/00313,2026-11-14,lunas,917276000
+PKT-0601,2026-10-15,Sekretariat,VND-0007,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,68786000,INV/0007/00111,2026-11-03,lunas,68786000
+PKT-0602,2026-10-16,Perencanaan,VND-0053,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,2054000,INV/0053/00285,2026-11-18,lunas,2054000
+PKT-0603,2026-10-16,Sarana dan Prasarana,VND-0008,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,4340000,INV/0008/00640,2026-11-05,lunas,4340000
+PKT-0604,2026-10-16,Teknologi Informasi,VND-0012,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,34475000,INV/0012/00527,2026-11-02,lunas,34475000
+PKT-0605,2026-10-17,Keuangan,VND-0017,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,217520000,INV/0017/00369,2026-11-22,lunas,217520000
+PKT-0606,2026-10-18,Keuangan,VND-0016,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,2585000,INV/0016/00430,2026-11-25,lunas,2585000
+PKT-0607,2026-10-18,Keuangan,VND-0004,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,613056000,INV/0004/00407,2026-11-07,lunas,613056000
+PKT-0608,2026-10-18,Perencanaan,VND-0036,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,3073000,INV/0036/00307,2026-11-16,lunas,3073000
+PKT-0609,2026-10-18,Perencanaan,VND-0043,Jasa pengawasan pekerjaan,Konsultansi,Tender,91728000,INV/0043/00286,2026-11-22,lunas,91728000
+PKT-0610,2026-10-18,Sekretariat,VND-0027,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,1939000,INV/0027/00072,2026-11-09,lunas,1939000
+PKT-0611,2026-10-18,Sekretariat,VND-0043,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,15399000,INV/0043/00020,2026-11-25,lunas,15399000
+PKT-0612,2026-10-19,Keuangan,VND-0025,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,16312000,INV/0025/00473,2026-11-18,lunas,16312000
+PKT-0613,2026-10-19,Sekretariat,VND-0054,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,1090000,INV/0054/00050,2026-11-14,lunas,1090000
+PKT-0614,2026-10-19,Sekretariat,VND-0012,Jasa pengawasan pekerjaan,Konsultansi,Tender,515822000,INV/0012/00100,2026-11-03,lunas,515822000
+PKT-0615,2026-10-19,Umum dan Kepegawaian,VND-0051,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,62888000,INV/0051/00224,2026-11-24,lunas,62888000
+PKT-0616,2026-10-19,Umum dan Kepegawaian,VND-0042,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,241830000,INV/0042/00124,2026-11-30,lunas,241830000
+PKT-0617,2026-10-20,Sarana dan Prasarana,VND-0017,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,64938000,INV/0017/00709,2026-11-10,lunas,64938000
+PKT-0618,2026-10-20,Sarana dan Prasarana,VND-0012,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,290068000,INV/0012/00607,2026-11-14,lunas,290068000
+PKT-0619,2026-10-21,Perencanaan,VND-0060,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,7718000,INV/0060/00340,2026-11-30,lunas,7718000
+PKT-0620,2026-10-21,Sarana dan Prasarana,VND-0032,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,12706000,INV/0032/00773,2026-11-17,lunas,12706000
+PKT-0621,2026-10-21,Sekretariat,VND-0003,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,57876000,INV/0003/00099,2026-11-21,lunas,57876000
+PKT-0622,2026-10-21,Umum dan Kepegawaian,VND-0043,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,263290000,INV/0043/00160,2026-11-19,lunas,263290000
+PKT-0623,2026-10-21,Umum dan Kepegawaian,VND-0011,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,408475000,INV/0011/00145,2026-11-10,lunas,408475000
+PKT-0624,2026-10-22,Keuangan,VND-0047,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,77179000,INV/0047/00480,2026-11-30,lunas,77179000
+PKT-0625,2026-10-22,Perencanaan,VND-0042,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,578762000,INV/0042/00360,2026-11-28,lunas,578762000
+PKT-0626,2026-10-22,Sarana dan Prasarana,VND-0009,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,43401000,INV/0009/00652,2026-11-30,lunas,43401000
+PKT-0627,2026-10-22,Teknologi Informasi,VND-0002,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,205353000,INV/0002/00543,2026-11-17,lunas,205353000
+PKT-0628,2026-10-23,Teknologi Informasi,VND-0034,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,459727000,INV/0034/00510,2026-11-12,lunas,459727000
+PKT-0629,2026-10-23,Umum dan Kepegawaian,VND-0033,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,26298000,INV/0033/00150,2026-11-09,lunas,26298000
+PKT-0630,2026-10-24,Perencanaan,VND-0055,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,2304000,INV/0055/00283,2026-11-30,lunas,2304000
+PKT-0631,2026-10-24,Perencanaan,VND-0005,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,34475000,INV/0005/00316,2026-11-21,lunas,34475000
+PKT-0632,2026-10-24,Sarana dan Prasarana,VND-0032,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,10471000,INV/0032/00771,2026-11-12,lunas,10471000
+PKT-0633,2026-10-24,Sekretariat,VND-0025,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,6879000,INV/0025/00025,2026-11-29,lunas,6879000
+PKT-0634,2026-10-25,Keuangan,VND-0049,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,145378000,INV/0049/00395,2026-11-25,lunas,145378000
+PKT-0635,2026-10-25,Perencanaan,VND-0027,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,97163000,INV/0027/00329,2026-11-30,lunas,97163000
+PKT-0636,2026-10-25,Sarana dan Prasarana,VND-0021,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,29007000,INV/0021/00632,2026-11-10,lunas,29007000
+PKT-0637,2026-10-25,Sarana dan Prasarana,VND-0017,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,325462000,INV/0017/00710,2026-11-11,lunas,325462000
+PKT-0638,2026-10-26,Keuangan,VND-0030,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,13725000,INV/0030/00469,2026-11-30,lunas,13725000
+PKT-0639,2026-10-26,Keuangan,VND-0034,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,687860000,INV/0034/00396,2026-11-30,lunas,687860000
+PKT-0640,2026-10-26,Sekretariat,VND-0013,Rehabilitasi ruang kerja,Konstruksi,E-Purchasing,459727000,INV/0013/00001,2026-11-30,lunas,459727000
+PKT-0641,2026-10-26,Umum dan Kepegawaian,VND-0032,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,55277000,INV/0032/00144,2026-11-30,lunas,55277000
+PKT-0642,2026-10-27,Sarana dan Prasarana,VND-0032,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,17105000,INV/0032/00772,2026-11-30,lunas,17105000
+PKT-0643,2026-10-27,Sekretariat,VND-0028,Pemeliharaan jalan lingkungan kantor,Konstruksi,Tender,386812000,INV/0028/00055,2026-11-14,lunas,386812000
+PKT-0644,2026-10-27,Teknologi Informasi,VND-0003,Jasa konsultansi perencanaan,Konsultansi,Pengadaan Langsung,17278000,INV/0003/00531,2026-11-29,lunas,17278000
+PKT-0645,2026-10-28,Keuangan,VND-0031,Kajian kebutuhan sistem informasi,Konsultansi,E-Purchasing,365174000,INV/0031/00447,2026-11-20,lunas,365174000
+PKT-0646,2026-10-28,Perencanaan,VND-0022,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,183021000,INV/0022/00342,2026-11-19,lunas,183021000
+PKT-0647,2026-10-29,Sekretariat,VND-0034,Pembangunan pagar kantor,Konstruksi,Pengadaan Langsung,4097000,INV/0034/00016,2026-11-30,lunas,4097000
+PKT-0648,2026-10-30,Keuangan,VND-0051,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,2441000,INV/0051/00446,2026-11-13,lunas,2441000
+PKT-0649,2026-10-30,Sekretariat,VND-0006,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,115478000,INV/0006/00107,2026-11-30,lunas,115478000
+PKT-0650,2026-10-31,Sekretariat,VND-0036,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,7718000,INV/0036/00076,2026-11-30,lunas,7718000
+PKT-0651,2026-10-31,Sekretariat,VND-0053,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,12957000,INV/0053/00101,2026-11-30,lunas,12957000
+PKT-0652,2026-10-31,Sekretariat,VND-0004,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,19387000,INV/0004/00029,2026-11-28,lunas,19387000
+PKT-0653,2026-10-31,Umum dan Kepegawaian,VND-0010,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,28748000,INV/0010/00190,2026-11-30,lunas,28748000
+PKT-0654,2026-11-01,Keuangan,VND-9999,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,196062000,INV/0029/00732,2026-11-30,lunas,196062000
+PKT-0655,2026-11-01,Perencanaan,VND-0058,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,4597000,INV/0058/00293,2026-11-30,lunas,4597000
+PKT-0656,2026-11-01,Sarana dan Prasarana,VND-0034,Pemeliharaan jalan lingkungan kantor,Konstruksi,Pengadaan Langsung,34475000,INV/0034/00601,2026-11-26,lunas,34475000
+PKT-0657,2026-11-01,Teknologi Informasi,VND-0030,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,613056000,INV/0030/00525,2026-11-30,lunas,613056000
+PKT-0658,2026-11-01,Umum dan Kepegawaian,VND-0047,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,8292000,INV/0047/00194,2026-11-23,lunas,8292000
+PKT-0659,2026-11-01,Umum dan Kepegawaian,VND-0004,Jasa pengawasan pekerjaan,Konsultansi,Tender,99518000,INV/0004/00215,2026-11-30,lunas,99518000
+PKT-0660,2026-11-02,Sarana dan Prasarana,VND-0032,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,12608000,INV/0032/00756,2026-11-30,lunas,12608000
+PKT-0661,2026-11-02,Sarana dan Prasarana,VND-0006,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,68786000,INV/0006/00702,2026-11-30,lunas,68786000
+PKT-0662,2026-11-02,Teknologi Informasi,VND-0021,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,386812000,INV/0021/00586,2026-11-30,lunas,386812000
+PKT-0663,2026-11-02,Umum dan Kepegawaian,VND-0050,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,73888000,INV/0050/00154,2026-11-30,lunas,73888000
+PKT-0664,2026-11-03,Sarana dan Prasarana,VND-0025,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,2054000,INV/0025/00623,2026-11-30,lunas,2054000
+PKT-0665,2026-11-04,Sarana dan Prasarana,VND-0054,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,2738000,INV/0054/00605,2026-11-25,lunas,2738000
+PKT-0666,2026-11-05,Keuangan,VND-0009,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,45973000,INV/0009/00475,2026-11-19,lunas,45973000
+PKT-0667,2026-11-05,Keuangan,VND-0050,Rehabilitasi ruang kerja,Konstruksi,Tender,649382000,INV/0050/00376,2026-11-30,lunas,649382000
+PKT-0668,2026-11-05,Perencanaan,VND-0060,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,1631000,INV/0060/00315,2026-11-30,lunas,1631000
+PKT-0669,2026-11-05,Sekretariat,VND-0029,Pembangunan pagar kantor,Konstruksi,Tender,6131000,INV/0029/00049,2026-11-30,lunas,6131000
+PKT-0670,2026-11-05,Teknologi Informasi,VND-0036,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,12957000,INV/0036/00578,2026-11-30,lunas,12957000
+PKT-0671,2026-11-06,Keuangan,VND-0045,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,4097000,INV/0045/00378,2026-11-30,lunas,4097000
+PKT-0672,2026-11-07,Teknologi Informasi,VND-0048,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,192808000,INV/0048/00736,2026-11-30,lunas,192808000
+PKT-0673,2026-11-07,Teknologi Informasi,VND-0057,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,817523000,INV/0057/00526,2026-11-30,lunas,817523000
+PKT-0674,2026-11-08,Sekretariat,VND-0021,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,18302000,INV/0021/00120,2026-11-30,lunas,18302000
+PKT-0675,2026-11-09,Sekretariat,VND-0056,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,230409000,INV/0056/00075,2026-11-30,lunas,230409000
+PKT-0676,2026-11-10,Keuangan,VND-0001,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,86596000,INV/0001/00463,2026-11-30,lunas,86596000
+PKT-0677,2026-11-11,Umum dan Kepegawaian,VND-0043,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,758052000,INV/0043/00140,2026-11-30,lunas,758052000
+PKT-0678,2026-11-12,Perencanaan,VND-0008,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,48697000,INV/0008/00291,2026-11-30,lunas,48697000
+PKT-0679,2026-11-12,Teknologi Informasi,VND-0045,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,273842000,INV/0045/00530,2026-11-30,lunas,273842000
+PKT-0680,2026-11-13,Keuangan,VND-0055,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,1090000,INV/0055/00414,2026-11-30,lunas,1090000
+PKT-0681,2026-11-13,Keuangan,VND-0019,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,6131000,INV/0019/00432,2026-11-30,lunas,6131000
+PKT-0682,2026-11-13,Keuangan,VND-0012,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,81752000,INV/0012/00401,2026-11-30,lunas,81752000
+PKT-0683,2026-11-13,Sarana dan Prasarana,VND-0051,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,205353000,INV/0051/00666,2026-11-30,lunas,205353000
+PKT-0684,2026-11-13,Sekretariat,VND-0026,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,137246000,INV/0026/00012,2026-11-30,lunas,137246000
+PKT-0685,2026-11-13,Sekretariat,VND-0056,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,E-Purchasing,409732000,INV/0056/00019,2026-11-30,lunas,409732000
+PKT-0686,2026-11-13,Teknologi Informasi,VND-0058,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,2738000,INV/0058/00514,2026-11-30,lunas,2738000
+PKT-0687,2026-11-14,Perencanaan,VND-0049,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,2585000,INV/0049/00354,2026-11-30,lunas,2585000
+PKT-0688,2026-11-14,Perencanaan,VND-0016,Jasa konsultansi perencanaan,Konsultansi,E-Purchasing,971628000,INV/0016/00321,2026-11-30,lunas,971628000
+PKT-0689,2026-11-14,Sekretariat,VND-0050,Pengadaan perangkat komputer,Barang/Jasa Lainnya,E-Purchasing,27384000,INV/0050/00105,2026-11-29,lunas,27384000
+PKT-0690,2026-11-14,Teknologi Informasi,VND-0034,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,4340000,INV/0034/00537,2026-11-30,lunas,4340000
+PKT-0691,2026-11-14,Umum dan Kepegawaian,VND-0028,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,E-Purchasing,85464000,INV/0028/00205,2026-11-30,lunas,85464000
+PKT-0692,2026-11-15,Umum dan Kepegawaian,VND-0019,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,138371000,INV/0019/00175,2026-11-30,lunas,138371000
+PKT-0693,2026-11-16,Perencanaan,VND-0048,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,145378000,INV/0048/00331,2026-11-30,lunas,145378000
+PKT-0694,2026-11-16,Teknologi Informasi,VND-0030,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,183021000,INV/0030/00486,2026-11-30,lunas,183021000
+PKT-0695,2026-11-18,Keuangan,VND-0021,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,20535000,INV/0021/00434,2026-11-30,lunas,20535000
+PKT-0696,2026-11-18,Teknologi Informasi,VND-0010,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Pengadaan Langsung,77179000,INV/0010/00484,2026-11-30,lunas,77179000
+PKT-0697,2026-11-19,Sekretariat,VND-0008,Rehabilitasi ruang kerja,Konstruksi,Tender,771792000,INV/0008/00008,2026-11-30,lunas,771792000
+PKT-0698,2026-11-20,Keuangan,VND-0023,Kajian kebutuhan sistem informasi,Konsultansi,Pengadaan Langsung,3255000,INV/0023/00449,2026-11-30,lunas,3255000
+PKT-0699,2026-11-20,Perencanaan,VND-0015,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,51582000,INV/0015/00249,2026-11-30,lunas,51582000
+PKT-0700,2026-11-20,Sarana dan Prasarana,VND-0032,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,17575000,INV/0032/00759,2026-11-30,lunas,17575000
+PKT-0701,2026-11-20,Teknologi Informasi,VND-0025,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,137246000,INV/0025/00493,2026-11-30,lunas,137246000
+PKT-0702,2026-11-20,Teknologi Informasi,VND-0045,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Tender,273842000,INV/0045/00530,2026-11-30,lunas,273842000
+PKT-0703,2026-11-21,Teknologi Informasi,VND-0056,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,Pengadaan Langsung,2585000,INV/0056/00545,2026-11-30,lunas,2585000
+PKT-0704,2026-11-21,Umum dan Kepegawaian,VND-0039,Jasa pengawasan pekerjaan,Konsultansi,Pengadaan Langsung,8552000,INV/0039/00220,2026-11-30,lunas,8552000
+PKT-0705,2026-11-21,Umum dan Kepegawaian,VND-0050,Jasa kebersihan gedung,Barang/Jasa Lainnya,Pengadaan Langsung,73431000,INV/0050/00135,2026-11-30,lunas,73431000
+PKT-0706,2026-11-22,Keuangan,VND-0047,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Tender,290068000,INV/0047/00406,2026-11-30,lunas,290068000
+PKT-0707,2026-11-22,Sekretariat,VND-0031,Pengadaan perangkat komputer,Barang/Jasa Lainnya,Pengadaan Langsung,13725000,INV/0031/00015,2026-11-30,lunas,13725000
+PKT-0708,2026-11-22,Teknologi Informasi,VND-0006,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,917276000,INV/0006/00535,2026-11-30,lunas,917276000
+PKT-0709,2026-11-23,Sarana dan Prasarana,VND-0018,Rehabilitasi ruang kerja,Konstruksi,Pengadaan Langsung,2175000,INV/0018/00651,2026-11-30,lunas,2175000
+PKT-0710,2026-11-23,Sarana dan Prasarana,VND-0050,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,434010000,INV/0050/00635,2026-11-30,lunas,434010000
+PKT-0711,2026-11-23,Sarana dan Prasarana,VND-0013,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,971628000,INV/0013/00622,2026-11-30,lunas,971628000
+PKT-0712,2026-11-25,Keuangan,VND-0041,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,1540000,INV/0041/00424,2026-11-30,lunas,1540000
+PKT-0713,2026-11-25,Keuangan,VND-0006,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,61306000,INV/0006/00373,2026-11-30,lunas,61306000
+PKT-0714,2026-11-26,Keuangan,VND-0024,Pengadaan alat tulis kantor,Barang/Jasa Lainnya,Tender,258523000,INV/0024/00444,2026-11-30,lunas,258523000
+PKT-0715,2026-11-26,Keuangan,VND-0047,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,771792000,INV/0047/00456,2026-11-30,lunas,771792000
+PKT-0716,2026-11-26,Sekretariat,VND-0040,Jasa kebersihan gedung,Barang/Jasa Lainnya,Tender,344747000,INV/0040/00090,2026-11-30,lunas,344747000
+PKT-0717,2026-11-27,Sekretariat,VND-0053,Jasa kebersihan gedung,Barang/Jasa Lainnya,E-Purchasing,273842000,INV/0053/00040,2026-11-30,lunas,273842000
+PKT-0718,2026-11-28,Sekretariat,VND-0032,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Pengadaan Langsung,81752000,INV/0032/00037,2026-11-30,lunas,81752000
+PKT-0719,2026-11-29,Sekretariat,VND-0031,Pemeliharaan kendaraan dinas,Barang/Jasa Lainnya,Tender,2054000,INV/0031/00022,2026-11-30,lunas,2054000
+PKT-0720,2026-11-29,Umum dan Kepegawaian,VND-0041,Pengadaan konsumsi rapat,Barang/Jasa Lainnya,E-Purchasing,35497000,INV/0041/00177,2026-11-30,lunas,35497000

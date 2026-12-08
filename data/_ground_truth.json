@@ -1,0 +1,65 @@
+{
+  "as_of": "2026-11-30",
+  "seed": 42,
+  "benford_unit": "Umum dan Kepegawaian",
+  "expected_exceptions": {
+    "P-01": [
+      "Umum dan Kepegawaian"
+    ],
+    "P-02": [
+      "PKT-0113",
+      "PKT-0136",
+      "PKT-0408",
+      "PKT-0433",
+      "PKT-0679",
+      "PKT-0702"
+    ],
+    "P-03": [
+      "PKT-0062",
+      "PKT-0072",
+      "PKT-0241",
+      "PKT-0250",
+      "PKT-0272",
+      "PKT-0289"
+    ],
+    "P-04": [
+      "PKT-0015",
+      "PKT-0020",
+      "PKT-0030",
+      "PKT-0103",
+      "PKT-0114",
+      "PKT-0120",
+      "PKT-0121",
+      "PKT-0506",
+      "PKT-0517",
+      "PKT-0518",
+      "PKT-0523"
+    ],
+    "P-05": [
+      "PKT-0047",
+      "PKT-0464",
+      "PKT-0466",
+      "PKT-0500",
+      "PKT-0654",
+      "PKT-0672"
+    ],
+    "P-06": [
+      "PKT-0074",
+      "PKT-0126",
+      "PKT-0171"
+    ],
+    "P-07": [
+      "VND-0017",
+      "VND-0026",
+      "VND-0030",
+      "VND-0033",
+      "VND-0040",
+      "VND-0043"
+    ],
+    "P-08": [
+      "Sarana dan Prasarana / VND-0032"
+    ]
+  },
+  "needs_verification": {},
+  "data_quality_issues": []
+}
