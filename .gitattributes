@@ -1,0 +1,2 @@
+data/*.csv text eol=crlf
+data_quality_demo/*.csv text eol=crlf

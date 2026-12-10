@@ -22,7 +22,13 @@ from generate_data import generate, write_csv  # noqa: E402
 from procurement_audit.__main__ import main as cli_main  # noqa: E402
 from procurement_audit.checks import benford_stats, mask, run_all, rupiah, similarity  # noqa: E402
 from procurement_audit.loader import load, parse_rupiah  # noqa: E402
-from procurement_audit.report import _safe_csv_cell, md_cell, risk_for, validate_config, write_reports  # noqa: E402
+from procurement_audit.report import (  # noqa: E402
+    _safe_csv_cell,
+    md_cell,
+    risk_for,
+    validate_config,
+    write_reports,
+)
 
 CONFIG_PATH = str(ROOT / "config" / "audit_config.json")
 CONFIG = json.loads(Path(CONFIG_PATH).read_text(encoding="utf-8"))
@@ -189,13 +195,16 @@ class TestRules(unittest.TestCase):
             build_dataset(folder, 42)
             rows = read_rows(folder / "pengadaan.csv")
             candidates = [
-                r for r in rows
-                if r["metode"] == "Pengadaan Langsung" and r["jenis"] == "Barang/Jasa Lainnya"
+                r for r in rows if r["metode"] == "Pengadaan Langsung" and r["jenis"] == "Barang/Jasa Lainnya"
             ]
-            first, second = candidates[0], next(
-                r for r in candidates[1:]
-                if r["unit_kerja"] == candidates[0]["unit_kerja"]
-                and r["vendor_id"] != candidates[0]["vendor_id"]
+            first, second = (
+                candidates[0],
+                next(
+                    r
+                    for r in candidates[1:]
+                    if r["unit_kerja"] == candidates[0]["unit_kerja"]
+                    and r["vendor_id"] != candidates[0]["vendor_id"]
+                ),
             )
             first["nilai"] = "120000000"
             second["nilai"] = "120000000"
@@ -205,7 +214,9 @@ class TestRules(unittest.TestCase):
             result = next(r for r in run_all(load_folder(folder), CONFIG, AS_OF) if r.check_id == "P-04")
             flagged = {item.account for item in result.exceptions}
             self.assertTrue({first["paket_id"], second["paket_id"]} <= flagged)
-            self.assertTrue(any("lintas" in item.detail and "RUP ID" in item.detail for item in result.exceptions))
+            self.assertTrue(
+                any("lintas" in item.detail and "RUP ID" in item.detail for item in result.exceptions)
+            )
 
     def test_split_with_same_description_is_escalated(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -372,6 +383,9 @@ class TestReport(unittest.TestCase):
             with self.subTest(value=value):
                 self.assertTrue(_safe_csv_cell(value).startswith("'"))
         self.assertEqual(_safe_csv_cell("Vendor normal"), "Vendor normal")
+        for value in ("\t=1+1", "\r\n=1+1"):
+            self.assertTrue(_safe_csv_cell(value).startswith("'"))
+        self.assertEqual(_safe_csv_cell("tn=bukan formula"), "tn=bukan formula")
 
     def test_markdown_cell_escapes_pipe(self):
         self.assertEqual(md_cell("a|b\nc"), "a\\|b c")

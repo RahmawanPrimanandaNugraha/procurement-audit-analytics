@@ -1,6 +1,7 @@
 """Pengujian analisis relasi vendor dan perlindungan identitas."""
-from datetime import date
+
 import unittest
+from datetime import date
 
 from procurement_audit.vendor_network import (
     analyze_vendor_relationships,
@@ -12,24 +13,40 @@ class TestVendorNetwork(unittest.TestCase):
     def setUp(self):
         self.vendors = [
             {
-                "vendor_id": "V1", "nama_vendor": "PT Alpha", "npwp": "12.345.678.9-012.000",
-                "no_rekening": "001234567890", "alamat": "Jl. Mawar No. 1",
-                "tanggal_terdaftar": "2020-01-01", "status": "Aktif",
+                "vendor_id": "V1",
+                "nama_vendor": "PT Alpha",
+                "npwp": "12.345.678.9-012.000",
+                "no_rekening": "001234567890",
+                "alamat": "Jl. Mawar No. 1",
+                "tanggal_terdaftar": "2020-01-01",
+                "status": "Aktif",
             },
             {
-                "vendor_id": "V2", "nama_vendor": "CV Beta", "npwp": "123456789012000",
-                "no_rekening": "998877665544", "alamat": "Jl. Mawar No. 1",
-                "tanggal_terdaftar": "2021-01-01", "status": "Aktif",
+                "vendor_id": "V2",
+                "nama_vendor": "CV Beta",
+                "npwp": "123456789012000",
+                "no_rekening": "998877665544",
+                "alamat": "Jl. Mawar No. 1",
+                "tanggal_terdaftar": "2021-01-01",
+                "status": "Aktif",
             },
             {
-                "vendor_id": "V3", "nama_vendor": "PT Gamma", "npwp": "999999999999999",
-                "no_rekening": "777777777777", "alamat": "Jl. Kenanga No. 9",
-                "tanggal_terdaftar": "2027-01-01", "status": "Aktif",
+                "vendor_id": "V3",
+                "nama_vendor": "PT Gamma",
+                "npwp": "999999999999999",
+                "no_rekening": "777777777777",
+                "alamat": "Jl. Kenanga No. 9",
+                "tanggal_terdaftar": "2027-01-01",
+                "status": "Aktif",
             },
             {
-                "vendor_id": "V4", "nama_vendor": "PT Delta", "npwp": "",
-                "no_rekening": "-", "alamat": "Jl. Mawar No. 1",
-                "tanggal_terdaftar": "2019-01-01", "status": "Nonaktif",
+                "vendor_id": "V4",
+                "nama_vendor": "PT Delta",
+                "npwp": "",
+                "no_rekening": "-",
+                "alamat": "Jl. Mawar No. 1",
+                "tanggal_terdaftar": "2019-01-01",
+                "status": "Nonaktif",
             },
         ]
 

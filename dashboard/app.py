@@ -4,6 +4,7 @@ Jalankan dari root repository:
     pip install -e ".[dashboard]"
     streamlit run dashboard/app.py
 """
+
 from __future__ import annotations
 
 import json
@@ -80,8 +81,15 @@ def result_frame(results: list, cfg: dict) -> pd.DataFrame:
                 }
             )
     columns = [
-        "Prosedur", "Risiko", "ID / Objek", "Nama", "Unit Kerja", "Rincian",
-        "Perhatian Khusus", "Perlu Verifikasi", "Catatan Verifikasi",
+        "Prosedur",
+        "Risiko",
+        "ID / Objek",
+        "Nama",
+        "Unit Kerja",
+        "Rincian",
+        "Perhatian Khusus",
+        "Perlu Verifikasi",
+        "Catatan Verifikasi",
     ]
     return pd.DataFrame(rows, columns=columns)
 
@@ -189,7 +197,8 @@ with right:
         st.success("Tidak ada pengecualian pada tanggal posisi yang dipilih.")
     else:
         risk_summary = (
-            exceptions["Risiko"].value_counts()
+            exceptions["Risiko"]
+            .value_counts()
             .reindex(["Tinggi", "Sedang", "Rendah"], fill_value=0)
             .rename_axis("Tingkat Risiko")
             .to_frame("Jumlah")
@@ -277,11 +286,7 @@ else:
 
     # Susun graf hanya dari vendor yang memiliki relasi. Koordinat melingkar stabil,
     # sehingga visualisasi tetap dapat dibaca tanpa komputasi layout eksternal.
-    connected_ids = sorted({
-        vendor_id
-        for rel in relationships
-        for vendor_id in (rel.vendor_a, rel.vendor_b)
-    })
+    connected_ids = sorted({vendor_id for rel in relationships for vendor_id in (rel.vendor_a, rel.vendor_b)})
     angle_step = (2 * math.pi) / max(len(connected_ids), 1)
     positions = {
         vendor_id: (
@@ -303,51 +308,69 @@ else:
             f"Kekuatan indikator: {rel.strength}"
         )
     fig = go.Figure()
-    fig.add_trace(go.Scatter(
-        x=edge_x, y=edge_y, mode="lines",
-        line={"width": 2, "color": "#9CA3AF"},
-        hoverinfo="skip", name="Relasi",
-    ))
+    fig.add_trace(
+        go.Scatter(
+            x=edge_x,
+            y=edge_y,
+            mode="lines",
+            line={"width": 2, "color": "#9CA3AF"},
+            hoverinfo="skip",
+            name="Relasi",
+        )
+    )
     edge_mid_x, edge_mid_y, edge_mid_text = [], [], []
     for rel in relationships:
         x0, y0 = positions[rel.vendor_a]
         x1, y1 = positions[rel.vendor_b]
         edge_mid_x.append((x0 + x1) / 2)
         edge_mid_y.append((y0 + y1) / 2)
-        edge_mid_text.append(
-            f"{rel.vendor_a} ↔ {rel.vendor_b}<br>{', '.join(rel.shared_attributes)}"
+        edge_mid_text.append(f"{rel.vendor_a} ↔ {rel.vendor_b}<br>{', '.join(rel.shared_attributes)}")
+    fig.add_trace(
+        go.Scatter(
+            x=edge_mid_x,
+            y=edge_mid_y,
+            mode="markers",
+            marker={"size": 10, "opacity": 0.01},
+            text=edge_mid_text,
+            hovertemplate="%{text}<extra></extra>",
+            showlegend=False,
         )
-    fig.add_trace(go.Scatter(
-        x=edge_mid_x, y=edge_mid_y, mode="markers",
-        marker={"size": 10, "opacity": 0.01},
-        text=edge_mid_text, hovertemplate="%{text}<extra></extra>",
-        showlegend=False,
-    ))
+    )
     node_x = [positions[v][0] for v in connected_ids]
     node_y = [positions[v][1] for v in connected_ids]
-    names = {
-        rel.vendor_a: rel.name_a for rel in relationships
-    }
+    names = {rel.vendor_a: rel.name_a for rel in relationships}
     names.update({rel.vendor_b: rel.name_b for rel in relationships})
     degree = {v: 0 for v in connected_ids}
     for rel in relationships:
         degree[rel.vendor_a] += 1
         degree[rel.vendor_b] += 1
-    fig.add_trace(go.Scatter(
-        x=node_x, y=node_y, mode="markers+text",
-        text=connected_ids, textposition="top center",
-        customdata=[[names[v], degree[v]] for v in connected_ids],
-        hovertemplate="<b>%{customdata[0]}</b><br>ID: %{text}<br>Relasi: %{customdata[1]}<extra></extra>",
-        marker={"size": [22 + 5 * degree[v] for v in connected_ids],
+    fig.add_trace(
+        go.Scatter(
+            x=node_x,
+            y=node_y,
+            mode="markers+text",
+            text=connected_ids,
+            textposition="top center",
+            customdata=[[names[v], degree[v]] for v in connected_ids],
+            hovertemplate="<b>%{customdata[0]}</b><br>ID: %{text}<br>Relasi: %{customdata[1]}<extra></extra>",
+            marker={
+                "size": [22 + 5 * degree[v] for v in connected_ids],
                 "color": [degree[v] for v in connected_ids],
-                "colorscale": "Blues", "showscale": True,
-                "colorbar": {"title": "Jumlah relasi"}},
-        name="Vendor",
-    ))
+                "colorscale": "Blues",
+                "showscale": True,
+                "colorbar": {"title": "Jumlah relasi"},
+            },
+            name="Vendor",
+        )
+    )
     fig.update_layout(
-        height=440, margin={"l": 10, "r": 10, "t": 20, "b": 10},
-        showlegend=False, xaxis={"visible": False}, yaxis={"visible": False},
-        plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
+        height=440,
+        margin={"l": 10, "r": 10, "t": 20, "b": 10},
+        showlegend=False,
+        xaxis={"visible": False},
+        yaxis={"visible": False},
+        plot_bgcolor="rgba(0,0,0,0)",
+        paper_bgcolor="rgba(0,0,0,0)",
     )
     st.plotly_chart(fig, use_container_width=True)
     relationship_rows = [
@@ -381,7 +404,6 @@ with st.expander("Metodologi dan batasan Vendor Relationship Analysis"):
     )
 
 
-
 st.subheader("Audit Evidence Management & Verification Workflow")
 st.caption(
     "Kelola tindak lanjut setiap pengecualian, dokumentasikan konfirmasi entitas, "
@@ -394,15 +416,17 @@ evidence_root = store_path.parent / "evidence_files"
 case_records = []
 for result in results:
     for item in result.exceptions:
-        case_records.append({
-            "case_id": make_case_id(result.check_id, item.account, item.name, item.detail),
-            "procedure_id": result.check_id,
-            "object_id": item.account,
-            "object_name": item.name,
-            "unit_name": item.unit,
-            "detail": item.detail,
-            "risk_level": risk_for(result.check_id, cfg),
-        })
+        case_records.append(
+            {
+                "case_id": make_case_id(result.check_id, item.account, item.name, item.detail),
+                "procedure_id": result.check_id,
+                "object_id": item.account,
+                "object_name": item.name,
+                "unit_name": item.unit,
+                "detail": item.detail,
+                "risk_level": risk_for(result.check_id, cfg),
+            }
+        )
 sync_exception_cases(store_path, case_records)
 case_rows = list_cases(store_path)
 
@@ -411,7 +435,7 @@ if not case_rows:
 else:
     status_counts = {status: sum(row["status"] == status for row in case_rows) for status in STATUSES}
     s_cols = st.columns(4)
-    for col, status in zip(s_cols, STATUSES):
+    for col, status in zip(s_cols, STATUSES, strict=True):
         col.metric(status, status_counts[status])
 
     case_options = {
@@ -463,8 +487,13 @@ else:
                 st.error("Nama pemeriksa wajib diisi.")
             else:
                 update_verification(
-                    store_path, selected_case_id, new_status,
-                    auditor_note, entity_response, verification_conclusion, verified_by,
+                    store_path,
+                    selected_case_id,
+                    new_status,
+                    auditor_note,
+                    entity_response,
+                    verification_conclusion,
+                    verified_by,
                 )
                 st.success("Hasil verifikasi berhasil disimpan pada register lokal.")
                 st.rerun()
@@ -492,14 +521,17 @@ else:
             else:
                 try:
                     saved = add_evidence(
-                        store_path, evidence_root, selected_case_id,
-                        evidence_file.name, evidence_file.getvalue(),
-                        evidence_file.type or "", evidence_description,
-                        collected_by, evidence_ref,
+                        store_path,
+                        evidence_root,
+                        selected_case_id,
+                        evidence_file.name,
+                        evidence_file.getvalue(),
+                        evidence_file.type or "",
+                        evidence_description,
+                        collected_by,
+                        evidence_ref,
                     )
-                    st.success(
-                        f"Bukti tersimpan. SHA-256: {saved['sha256']}"
-                    )
+                    st.success(f"Bukti tersimpan. SHA-256: {saved['sha256']}")
                     st.rerun()
                 except (ValueError, KeyError, OSError) as exc:
                     st.error(f"Bukti gagal disimpan: {exc}")
@@ -514,16 +546,18 @@ else:
         for evidence_item in evidence_items:
             integrity = verify_evidence_integrity(evidence_root, evidence_item)
             evidence_integrity[evidence_item["evidence_id"]] = integrity
-            evidence_display.append({
-                "Referensi": evidence_item["evidence_ref"],
-                "Nama File": evidence_item["original_filename"],
-                "Deskripsi": evidence_item["description"],
-                "Ukuran (byte)": evidence_item["size_bytes"],
-                "SHA-256": evidence_item["sha256"],
-                "Integritas": "Cocok" if integrity["valid"] else "Gagal",
-                "Dikumpulkan Oleh": evidence_item["collected_by"],
-                "Waktu UTC": evidence_item["collected_at"],
-            })
+            evidence_display.append(
+                {
+                    "Referensi": evidence_item["evidence_ref"],
+                    "Nama File": evidence_item["original_filename"],
+                    "Deskripsi": evidence_item["description"],
+                    "Ukuran (byte)": evidence_item["size_bytes"],
+                    "SHA-256": evidence_item["sha256"],
+                    "Integritas": "Cocok" if integrity["valid"] else "Gagal",
+                    "Dikumpulkan Oleh": evidence_item["collected_by"],
+                    "Waktu UTC": evidence_item["collected_at"],
+                }
+            )
         st.dataframe(pd.DataFrame(evidence_display), use_container_width=True, hide_index=True)
         st.download_button(
             "Unduh register bukti (CSV)",
@@ -532,9 +566,7 @@ else:
             mime="text/csv",
         )
 
-    check_result = next(
-        result for result in results if result.check_id == selected_case["procedure_id"]
-    )
+    check_result = next(result for result in results if result.check_id == selected_case["procedure_id"])
     try:
         working_paper = generate_working_paper_pdf(
             case=selected_case,
@@ -561,15 +593,17 @@ else:
         event_rows = list_events(store_path, selected_case_id)
         if event_rows:
             st.dataframe(
-                pd.DataFrame([
-                    {
-                        "Waktu UTC": event["event_at"],
-                        "Aktivitas": event["event_type"],
-                        "Aktor": event["actor"],
-                        "Detail": event["event_detail"],
-                    }
-                    for event in event_rows
-                ]),
+                pd.DataFrame(
+                    [
+                        {
+                            "Waktu UTC": event["event_at"],
+                            "Aktivitas": event["event_type"],
+                            "Aktor": event["actor"],
+                            "Detail": event["event_detail"],
+                        }
+                        for event in event_rows
+                    ]
+                ),
                 use_container_width=True,
                 hide_index=True,
             )

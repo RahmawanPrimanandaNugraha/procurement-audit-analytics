@@ -129,6 +129,7 @@ Penyimpanan default: `user_data/evidence_register.sqlite3` dan `user_data/eviden
 
 ## Dokumentasi pemeriksaan
 
+- [`docs/SPKN_MAPPING.md`](docs/SPKN_MAPPING.md): pemetaan keluaran prototipe ke Standar Pemeriksaan Keuangan Negara.
 - [`docs/AUDIT_PROCEDURE_TEST_MATRIX.md`](docs/AUDIT_PROCEDURE_TEST_MATRIX.md): prosedur, expected result, bukti, dan traceability (dihasilkan dari katalog).
 - [`docs/PORTFOLIO_CASE_STUDY.md`](docs/PORTFOLIO_CASE_STUDY.md): ringkasan proyek dari perspektif portofolio pemeriksaan.
 - [`docs/LEGAL_REFERENCE_GUIDE.md`](docs/LEGAL_REFERENCE_GUIDE.md): panduan memeriksa rujukan peraturan dan batas kriteria.
@@ -169,7 +170,7 @@ Nilai boleh ditulis `150000000`, `Rp 150.000.000`, atau `150,000,000`. Tanggal b
 
 ## Validasi akurasi
 
-Generator menyisipkan anomali yang diketahui dan mencatatnya di `_ground_truth.json`. File ini **tidak dibaca oleh tool audit**. Sebanyak unit test regresi (dijalankan otomatis oleh GitHub Actions) membuat data dengan 5 seed dan memastikan:
+Generator menyisipkan anomali yang diketahui dan mencatatnya di `_ground_truth.json`. File ini **tidak dibaca oleh tool audit**. Sebanyak 46 unit test regresi (dijalankan otomatis oleh GitHub Actions) membuat data dengan 5 seed dan memastikan:
 
 - setiap anomali terdeteksi (tidak ada *false negative*) dan tidak ada paket normal yang ikut ditandai (tidak ada *false positive*);
 - pada dataset demo isu kualitas data, hanya pengecualian yang benar-benar terdampak yang ditandai *perlu verifikasi*;
@@ -218,19 +219,32 @@ python -m procurement_audit --data data_quality_demo --as-of 2026-11-30 --out ou
 ```
 ├── .github/workflows/tests.yml  # lint + unit test otomatis setiap push
 ├── config/audit_config.json     # batas PL, jendela waktu, ambang, profil risiko
+├── dashboard/                   # antarmuka Streamlit (app.py) dan panduannya
 ├── data/                        # contoh data sintetis (bersih)
 ├── data_quality_demo/           # contoh data sintetis dengan isu kualitas data
 ├── contoh_output/               # contoh laporan dan kertas kerja (termasuk data_quality_demo/)
-├── docs/                        # matriks prosedur, studi kasus, screenshot
+├── docs/                        # matriks prosedur, studi kasus, pemetaan SPKN, screenshot
 ├── procurement_audit/
 │   ├── loader.py                # memuat & memvalidasi data, register bukti SHA-256
 │   ├── checks.py                # 8 uji analitik + penandaan perlu verifikasi
 │   ├── catalog.py               # kriteria, sebab, akibat, rekomendasi per uji
-│   └── report.py                # laporan Markdown/HTML dan kertas kerja CSV
+│   ├── report.py                # laporan Markdown/HTML dan kertas kerja CSV
+│   ├── vendor_network.py        # analisis relasi antar-vendor
+│   ├── evidence.py              # register tindak lanjut dan dokumen bukti (SQLite)
+│   ├── working_paper_pdf.py     # kertas kerja PDF draf
+│   └── audit_config.json        # konfigurasi bawaan paket (salinan config/)
 ├── scripts/generate_data.py     # generator data sintetis + ground truth
-├── tests/test_checks.py         # akurasi vs ground truth, kualitas data, config, laporan, end-to-end
+├── tests/                       # akurasi vs ground truth, bukti, relasi vendor, PDF
 └── CHANGELOG.md
 ```
+
+## Pengamanan ekspor
+
+Kertas kerja CSV menetralkan nilai teks yang diawali karakter formula spreadsheet (`=`, `+`, `-`, atau `@`) untuk mengurangi risiko CSV Formula Injection. Tetap perlakukan file hasil ekspor sebagai bukti kerja dan tinjau sebelum dibagikan.
+
+## Tanggal posisi pemeriksaan
+
+Parameter `--as-of` membatasi populasi kontrak pada tanggal posisi. Prosedur pembayaran juga mensyaratkan tanggal bayar tidak melewati tanggal posisi. Vendor yang baru terdaftar setelah tanggal posisi tidak masuk analisis identitas vendor. Tanggal kontrak kosong tetap dapat masuk prosedur yang tidak bergantung pada tanggal, tetapi tidak masuk prosedur berbasis tanggal.
 
 ## Batasan
 
@@ -249,12 +263,3 @@ python -m procurement_audit --data data_quality_demo --as-of 2026-11-30 --out ou
 ## Lisensi
 
 MIT
-
-
-## Pengamanan ekspor
-
-Kertas kerja CSV menetralkan nilai teks yang diawali karakter formula spreadsheet (`=`, `+`, `-`, atau `@`) untuk mengurangi risiko CSV Formula Injection. Tetap perlakukan file hasil ekspor sebagai bukti kerja dan tinjau sebelum dibagikan.
-
-## Tanggal posisi pemeriksaan
-
-Parameter `--as-of` membatasi populasi kontrak pada tanggal posisi. Prosedur pembayaran juga mensyaratkan tanggal bayar tidak melewati tanggal posisi. Vendor yang baru terdaftar setelah tanggal posisi tidak masuk analisis identitas vendor. Tanggal kontrak kosong tetap dapat masuk prosedur yang tidak bergantung pada tanggal, tetapi tidak masuk prosedur berbasis tanggal.

@@ -1,3 +1,12 @@
+# Changelog
+
+## Belum dirilis
+- Memperbaiki pengaman CSV Formula Injection: tab dan baris baru di awal sel kini diabaikan dengan benar.
+- Memperbaiki lint, format, dan path data pada workflow CI.
+- Menambahkan pemetaan ke SPKN (`docs/SPKN_MAPPING.md`).
+- Merapikan urutan CHANGELOG serta struktur dan susunan README.
+- Mengunci akhir baris CSV contoh (CRLF) agar hash bukti sama di semua sistem operasi.
+
 ## 1.7.0 - Portfolio Validation and Documentation
 
 - Menghapus badge CI dengan placeholder repository dan memperbaiki tautan ke proyek pendamping.
@@ -39,8 +48,6 @@
 - Menambahkan filter pengecualian dan ekspor CSV.
 - Mendukung dataset contoh, dataset kualitas data, serta unggahan CSV.
 - Menjadikan Streamlit dan pandas dependensi opsional agar CLI tetap ringan.
-
-# Changelog
 
 ## v1.2.0 - 2026-12-08
 - Baris dengan paket_id duplikat, vendor_id duplikat, atau referensi vendor ambigu dikarantina dari analitik.

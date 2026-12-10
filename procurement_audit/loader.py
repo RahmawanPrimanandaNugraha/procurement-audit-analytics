@@ -65,7 +65,8 @@ class AuditData:
     @property
     def vendors_by_id(self) -> dict[str, dict]:
         return {
-            v["vendor_id"]: v for v in self.vendors
+            v["vendor_id"]: v
+            for v in self.vendors
             if v.get("vendor_id") and v["vendor_id"] not in self.quarantined_vendor_ids
         }
 
@@ -73,7 +74,8 @@ class AuditData:
     def analytics_packages(self) -> list[dict]:
         """Paket yang kunci paket/vendor-nya tidak ambigu."""
         return [
-            p for p in self.packages
+            p
+            for p in self.packages
             if not p.get("_quarantined")
             and p.get("paket_id") not in self.quarantined_package_ids
             and p.get("vendor_id") not in self.quarantined_vendor_ids
@@ -184,9 +186,8 @@ def load(data_dir: str | Path, known_types: set[str] | None = None) -> AuditData
 
     # Kolom pembayaran tambahan opsional agar ekspor lama tetap dapat dibaca.
     for row in packages:
-        row["status_pembayaran"] = (
-            row.get("status_pembayaran", "").strip().lower()
-            or ("lunas" if row.get("tanggal_bayar") else "belum dibayar")
+        row["status_pembayaran"] = row.get("status_pembayaran", "").strip().lower() or (
+            "lunas" if row.get("tanggal_bayar") else "belum dibayar"
         )
         raw_paid = row.get("nilai_dibayar", "").strip()
         if raw_paid:
@@ -195,11 +196,15 @@ def load(data_dir: str | Path, known_types: set[str] | None = None) -> AuditData
                 if row["nilai_dibayar"] < 0:
                     raise ValueError("nilai_dibayar negatif")
             except ValueError:
-                issues.append(DataQualityIssue(
-                    "Kritis", "pengadaan.csv", "Nilai pembayaran tidak valid",
-                    f"{row['paket_id']}: nilai_dibayar {raw_paid!r} tidak valid",
-                    (f"pkt:{row['paket_id']}",),
-                ))
+                issues.append(
+                    DataQualityIssue(
+                        "Kritis",
+                        "pengadaan.csv",
+                        "Nilai pembayaran tidak valid",
+                        f"{row['paket_id']}: nilai_dibayar {raw_paid!r} tidak valid",
+                        (f"pkt:{row['paket_id']}",),
+                    )
+                )
                 row["nilai_dibayar"] = None
         else:
             row["nilai_dibayar"] = (
@@ -216,13 +221,17 @@ def load(data_dir: str | Path, known_types: set[str] | None = None) -> AuditData
         blank = [str(i) for i, row in enumerate(rows, 2) if not row.get(key)]
         if dup or blank:
             subjects = tuple(f"{prefix}:{v}" for v in dup)
-            issues.append(DataQualityIssue(
-                "Kritis", dataset, "Unique key",
-                f"Nilai duplikat pada {key}: {', '.join(dup[:10]) or '-'}; "
-                f"kunci kosong pada baris: {', '.join(blank[:10]) or '-'}. "
-                "Seluruh baris dengan kunci ambigu dikecualikan dari analitik.",
-                subjects,
-            ))
+            issues.append(
+                DataQualityIssue(
+                    "Kritis",
+                    dataset,
+                    "Unique key",
+                    f"Nilai duplikat pada {key}: {', '.join(dup[:10]) or '-'}; "
+                    f"kunci kosong pada baris: {', '.join(blank[:10]) or '-'}. "
+                    "Seluruh baris dengan kunci ambigu dikecualikan dari analitik.",
+                    subjects,
+                )
+            )
         if prefix == "pkt":
             quarantined_packages.update(dup)
             for row in rows:
@@ -233,7 +242,8 @@ def load(data_dir: str | Path, known_types: set[str] | None = None) -> AuditData
 
     master_ids = {v["vendor_id"] for v in vendors}
     orphans = [
-        p for p in packages
+        p
+        for p in packages
         if not p["vendor_id"] or p["vendor_id"] not in master_ids or p["vendor_id"] in quarantined_vendors
     ]
     if orphans:
@@ -285,5 +295,9 @@ def load(data_dir: str | Path, known_types: set[str] | None = None) -> AuditData
     ]
     return AuditData(
         [v for v in vendors if v["vendor_id"] not in quarantined_vendors],
-        packages, evidence, issues, quarantined_packages, quarantined_vendors
+        packages,
+        evidence,
+        issues,
+        quarantined_packages,
+        quarantined_vendors,
     )

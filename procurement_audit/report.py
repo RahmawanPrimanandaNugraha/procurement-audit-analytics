@@ -513,7 +513,7 @@ def _safe_csv_cell(value):
     """Cegah CSV/Formula Injection saat kertas kerja dibuka di spreadsheet."""
     if not isinstance(value, str):
         return value
-    candidate = value.lstrip(" \\t\\r\\n")
+    candidate = value.lstrip(" \t\r\n")
     if candidate.startswith(("=", "+", "-", "@")):
         return "'" + value
     return value
@@ -552,27 +552,28 @@ def write_working_paper(path: Path, results: list[CheckResult], cfg: dict) -> No
             for ex in r.exceptions:
                 writer.writerow(
                     [
-                        _safe_csv_cell(value) for value in [
-                        r.check_id,
-                        spec.title,
-                        risk_for(r.check_id, cfg),
-                        profile["likelihood"],
-                        profile["impact"],
-                        profile["likelihood"] * profile["impact"],
-                        ex.account,
-                        ex.name,
-                        ex.unit,
-                        ex.detail,
-                        spec.evidence,
-                        _render(spec, cfg)["procedure"],
-                        spec.expected,
-                        "Ya" if ex.escalate else "",
-                        ex.verify_note,
-                        "Perlu verifikasi data" if ex.verify_note else "Belum diverifikasi",
-                        "",
-                        "",
-                        "",
-                        "Belum ditindaklanjuti",
+                        _safe_csv_cell(value)
+                        for value in [
+                            r.check_id,
+                            spec.title,
+                            risk_for(r.check_id, cfg),
+                            profile["likelihood"],
+                            profile["impact"],
+                            profile["likelihood"] * profile["impact"],
+                            ex.account,
+                            ex.name,
+                            ex.unit,
+                            ex.detail,
+                            spec.evidence,
+                            _render(spec, cfg)["procedure"],
+                            spec.expected,
+                            "Ya" if ex.escalate else "",
+                            ex.verify_note,
+                            "Perlu verifikasi data" if ex.verify_note else "Belum diverifikasi",
+                            "",
+                            "",
+                            "",
+                            "Belum ditindaklanjuti",
                         ]
                     ]
                 )

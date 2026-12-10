@@ -10,8 +10,8 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from importlib.resources import files
 from datetime import date
+from importlib.resources import files
 from pathlib import Path
 
 from .catalog import CATALOG
@@ -23,7 +23,9 @@ from .report import validate_config, write_reports
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="procurement_audit", description="Analitik audit pengadaan")
     parser.add_argument("--data", default="data", help="Folder berisi vendor_master.csv dan pengadaan.csv")
-    parser.add_argument("--config", default=None, help="File konfigurasi aturan uji (default: konfigurasi bawaan package)")
+    parser.add_argument(
+        "--config", default=None, help="File konfigurasi aturan uji (default: konfigurasi bawaan package)"
+    )
     parser.add_argument("--as-of", default=date.today().isoformat(), help="Tanggal posisi data (YYYY-MM-DD)")
     parser.add_argument("--out", default="output", help="Folder keluaran laporan")
     args = parser.parse_args(argv)

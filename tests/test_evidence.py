@@ -1,4 +1,5 @@
 """Pengujian register bukti dan alur verifikasi lokal."""
+
 import tempfile
 import unittest
 from pathlib import Path
@@ -26,15 +27,17 @@ class TestEvidenceWorkflow(unittest.TestCase):
         self.case_id = make_case_id("P-02", "PKT-001", "Vendor A", "Invoice duplikat")
         sync_exception_cases(
             self.db,
-            [{
-                "case_id": self.case_id,
-                "procedure_id": "P-02",
-                "object_id": "PKT-001",
-                "object_name": "Vendor A",
-                "unit_name": "Unit A",
-                "detail": "Invoice duplikat",
-                "risk_level": "Tinggi",
-            }],
+            [
+                {
+                    "case_id": self.case_id,
+                    "procedure_id": "P-02",
+                    "object_id": "PKT-001",
+                    "object_name": "Vendor A",
+                    "unit_name": "Unit A",
+                    "detail": "Invoice duplikat",
+                    "risk_level": "Tinggi",
+                }
+            ],
         )
 
     def tearDown(self):
@@ -42,16 +45,26 @@ class TestEvidenceWorkflow(unittest.TestCase):
 
     def test_sync_is_idempotent_and_preserves_verification(self):
         update_verification(
-            self.db, self.case_id, "Sedang Diverifikasi",
-            "Catatan awal", "Menunggu jawaban", "", "Auditor A",
+            self.db,
+            self.case_id,
+            "Sedang Diverifikasi",
+            "Catatan awal",
+            "Menunggu jawaban",
+            "",
+            "Auditor A",
         )
         sync_exception_cases(
             self.db,
-            [{
-                "case_id": self.case_id, "procedure_id": "P-02",
-                "object_id": "PKT-001", "object_name": "Vendor A",
-                "detail": "Invoice duplikat", "risk_level": "Sedang",
-            }],
+            [
+                {
+                    "case_id": self.case_id,
+                    "procedure_id": "P-02",
+                    "object_id": "PKT-001",
+                    "object_name": "Vendor A",
+                    "detail": "Invoice duplikat",
+                    "risk_level": "Sedang",
+                }
+            ],
         )
         case = get_case(self.db, self.case_id)
         self.assertEqual(case["status"], "Sedang Diverifikasi")
@@ -66,8 +79,13 @@ class TestEvidenceWorkflow(unittest.TestCase):
 
     def test_update_verification_records_event(self):
         update_verification(
-            self.db, self.case_id, "Terverifikasi",
-            "Dokumen sesuai", "Entitas mengonfirmasi", "Sesuai bukti", "Auditor B",
+            self.db,
+            self.case_id,
+            "Terverifikasi",
+            "Dokumen sesuai",
+            "Entitas mengonfirmasi",
+            "Sesuai bukti",
+            "Auditor B",
         )
         case = get_case(self.db, self.case_id)
         self.assertIsNotNone(case["verified_at"])
@@ -76,9 +94,15 @@ class TestEvidenceWorkflow(unittest.TestCase):
 
     def test_evidence_hash_and_integrity(self):
         item = add_evidence(
-            self.db, self.evidence_root, self.case_id, "../kontrak.pdf",
-            b"contoh isi dokumen", "application/pdf",
-            "Kontrak paket", "Auditor A", "B-001",
+            self.db,
+            self.evidence_root,
+            self.case_id,
+            "../kontrak.pdf",
+            b"contoh isi dokumen",
+            "application/pdf",
+            "Kontrak paket",
+            "Auditor A",
+            "B-001",
         )
         self.assertEqual(len(item["sha256"]), 64)
         self.assertNotIn("/", item["original_filename"])
@@ -87,20 +111,32 @@ class TestEvidenceWorkflow(unittest.TestCase):
 
     def test_duplicate_evidence_upload_is_deduplicated(self):
         first = add_evidence(
-            self.db, self.evidence_root, self.case_id, "file.txt",
-            b"same content", collected_by="Auditor",
+            self.db,
+            self.evidence_root,
+            self.case_id,
+            "file.txt",
+            b"same content",
+            collected_by="Auditor",
         )
         second = add_evidence(
-            self.db, self.evidence_root, self.case_id, "renamed.txt",
-            b"same content", collected_by="Auditor",
+            self.db,
+            self.evidence_root,
+            self.case_id,
+            "renamed.txt",
+            b"same content",
+            collected_by="Auditor",
         )
         self.assertEqual(first["evidence_id"], second["evidence_id"])
         self.assertEqual(len(list_evidence(self.db, self.case_id)), 1)
 
     def test_modified_file_fails_integrity_check(self):
         item = add_evidence(
-            self.db, self.evidence_root, self.case_id, "bukti.txt",
-            b"original", collected_by="Auditor",
+            self.db,
+            self.evidence_root,
+            self.case_id,
+            "bukti.txt",
+            b"original",
+            collected_by="Auditor",
         )
         path = self.evidence_root / item["relative_path"]
         path.write_bytes(b"modified")
@@ -112,7 +148,10 @@ class TestEvidenceWorkflow(unittest.TestCase):
             add_evidence(self.db, self.evidence_root, self.case_id, "empty.txt", b"")
         with self.assertRaises(ValueError):
             add_evidence(
-                self.db, self.evidence_root, self.case_id, "large.bin",
+                self.db,
+                self.evidence_root,
+                self.case_id,
+                "large.bin",
                 b"x" * (50 * 1024 * 1024 + 1),
             )
 

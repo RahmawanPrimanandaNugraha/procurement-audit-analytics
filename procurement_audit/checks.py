@@ -158,7 +158,11 @@ def check_benford(data: AuditData, cfg: dict, as_of: date) -> CheckResult:
 
 def check_duplicate_invoice(data: AuditData, cfg: dict, as_of: date) -> CheckResult:
     """P-02: invoice dengan status pembayaran lunas yang sama muncul pada beberapa paket."""
-    population = [p for p in data.analytics_packages if p["nomor_invoice"] and _in_scope(p, as_of) and _is_paid(p, as_of)]
+    population = [
+        p
+        for p in data.analytics_packages
+        if p["nomor_invoice"] and _in_scope(p, as_of) and _is_paid(p, as_of)
+    ]
     result = CheckResult("P-02", len(population), "paket dengan nomor invoice terisi")
     groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for pkg in population:
@@ -188,7 +192,9 @@ def _payment_date(pkg: dict):
 def check_duplicate_amount(data: AuditData, cfg: dict, as_of: date) -> CheckResult:
     """P-03: vendor dan nilai sama, nomor invoice berbeda, tanggal bayar (atau kontrak) berdekatan."""
     window = cfg["duplicate_window_days"]
-    population = [p for p in data.valid_packages if _in_scope(p, as_of) and _is_paid(p, as_of) and _payment_date(p)[0]]
+    population = [
+        p for p in data.valid_packages if _in_scope(p, as_of) and _is_paid(p, as_of) and _payment_date(p)[0]
+    ]
     result = CheckResult(
         "P-03", len(population), "paket dengan nilai valid dan tanggal pembayaran atau kontrak"
     )
@@ -267,13 +273,12 @@ def check_split_purchases(data: AuditData, cfg: dict, as_of: date) -> CheckResul
         if rup_id and pkg["tanggal_kontrak"] and pkg["nilai"] <= _limit(pkg, cfg):
             cross_vendor[(pkg["unit_kerja"], pkg["jenis"], rup_id)].append(pkg)
     already_flagged = set(best)
-    for (unit, jenis, rup_id), items in cross_vendor.items():
+    for (_unit, jenis, rup_id), items in cross_vendor.items():
         items.sort(key=lambda p: (p["tanggal_kontrak"], p["paket_id"]))
         limit = cfg["pl_limits"][jenis]
         for i, first in enumerate(items):
             members = [
-                x for x in items[i:]
-                if (x["tanggal_kontrak"] - first["tanggal_kontrak"]).days <= window
+                x for x in items[i:] if (x["tanggal_kontrak"] - first["tanggal_kontrak"]).days <= window
             ]
             if len(members) < 2 or len({x["vendor_id"] for x in members}) < 2:
                 continue
@@ -283,13 +288,16 @@ def check_split_purchases(data: AuditData, cfg: dict, as_of: date) -> CheckResul
             for pkg in members:
                 if pkg["paket_id"] in already_flagged:
                     continue
-                result.exceptions.append(_item(
-                    data, pkg,
-                    f"{len(members)} paket PL ({jenis}) pada unit yang sama, lintas "
-                    f"{len({x['vendor_id'] for x in members})} vendor, dengan RUP ID {rup_id} "
-                    f"dalam {window} hari berjumlah {rupiah(total)}, melebihi batas {rupiah(limit)}. "
-                    "Keterkaitan kebutuhan perlu dikonfirmasi ke dokumen perencanaan."
-                ))
+                result.exceptions.append(
+                    _item(
+                        data,
+                        pkg,
+                        f"{len(members)} paket PL ({jenis}) pada unit yang sama, lintas "
+                        f"{len({x['vendor_id'] for x in members})} vendor, dengan RUP ID {rup_id} "
+                        f"dalam {window} hari berjumlah {rupiah(total)}, melebihi batas {rupiah(limit)}. "
+                        "Keterkaitan kebutuhan perlu dikonfirmasi ke dokumen perencanaan.",
+                    )
+                )
                 already_flagged.add(pkg["paket_id"])
 
     threshold = cfg["split_description_similarity"]
@@ -359,7 +367,11 @@ def check_over_limit(data: AuditData, cfg: dict, as_of: date) -> CheckResult:
 
 def check_shared_vendor_identity(data: AuditData, cfg: dict, as_of: date) -> CheckResult:
     """P-07: vendor berbeda dengan NPWP, nomor rekening, atau alamat yang sama."""
-    vendors = [v for v in data.vendors if v["vendor_id"] and (not v.get("tanggal_terdaftar") or v["tanggal_terdaftar"] <= as_of.isoformat())]
+    vendors = [
+        v
+        for v in data.vendors
+        if v["vendor_id"] and (not v.get("tanggal_terdaftar") or v["tanggal_terdaftar"] <= as_of.isoformat())
+    ]
     result = CheckResult("P-07", len(vendors), "vendor pada vendor master")
     attributes = (
         ("NPWP", "npwp", lambda s: re.sub(r"\D", "", s)),

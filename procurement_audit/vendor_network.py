@@ -3,6 +3,7 @@
 Modul ini menghasilkan indikator hubungan untuk ditelaah pemeriksa. Nilai identitas
 mentah tidak pernah dikembalikan; hanya nilai yang sudah disamarkan yang disajikan.
 """
+
 from __future__ import annotations
 
 import re
@@ -58,10 +59,7 @@ def analyze_vendor_relationships(vendors: list[dict], as_of: date) -> list[Vendo
     NPWP dan rekening diperlakukan sebagai indikator kuat. Alamat identik merupakan
     indikator lemah karena beberapa vendor sah dapat memakai alamat kantor yang sama.
     """
-    eligible = [
-        v for v in vendors
-        if _usable(v.get("vendor_id")) and _eligible(v, as_of)
-    ]
+    eligible = [v for v in vendors if _usable(v.get("vendor_id")) and _eligible(v, as_of)]
     indexes: dict[str, dict[str, set[str]]] = {
         "NPWP": defaultdict(set),
         "Rekening": defaultdict(set),
@@ -110,11 +108,7 @@ def analyze_vendor_relationships(vendors: list[dict], as_of: date) -> list[Vendo
             else "Hanya alamat yang sama. Indikator ini lemah dan dapat terjadi secara sah, "
             "misalnya beberapa vendor berada di gedung atau kawasan yang sama."
         )
-        output.append(
-            VendorRelationship(
-                a, name_a, b, name_b, labels, masked, strength, explanation
-            )
-        )
+        output.append(VendorRelationship(a, name_a, b, name_b, labels, masked, strength, explanation))
     return output
 
 
@@ -123,9 +117,5 @@ def relationship_summary(relationships: list[VendorRelationship]) -> dict[str, i
         "pasangan": len(relationships),
         "indikator_tinggi": sum(r.strength == "Tinggi" for r in relationships),
         "indikator_rendah": sum(r.strength == "Rendah" for r in relationships),
-        "vendor_terkait": len({
-            vendor_id
-            for r in relationships
-            for vendor_id in (r.vendor_a, r.vendor_b)
-        }),
+        "vendor_terkait": len({vendor_id for r in relationships for vendor_id in (r.vendor_a, r.vendor_b)}),
     }
