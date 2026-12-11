@@ -1,5 +1,6 @@
 # Procurement Audit Analytics: Analitik Pengujian Data Pengadaan
 
+[![tests](https://github.com/RahmawanPrimanandaNugraha/procurement-audit-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/RahmawanPrimanandaNugraha/procurement-audit-analytics/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![CLI dependencies](https://img.shields.io/badge/CLI%20dependencies-none-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
